@@ -30,6 +30,12 @@ The total transmission size, as well as the sample size and whether samples are 
 
 # Changelog
 ## Most Recent Version (Turtle GPS v2.1)
+- Added zone cutouts for the power plane around the RF paths.
+- Swapped the RF relay lines to allow the LoRa IC to correctly toggle between TX and RX.
+- Disconnected 3.3 V from the VR_ANA and VR_DIG pins on the LoRa IC as this was a key issue in former iterations.
+- Added a 15pF capacitor on the XTA line for the LoRa IC and removed the 100k Ohm resistor on the XTB line to make it floating in line with the LoRa datasheet requirements.
+- Added a 47pF decoupling capacitor on the VBAT_RF line for the LoRa IC.
+- Replaced the FIR filter in the FPGA with a CIC filter which handles the decimation, followed by an FIR filter to flatten the response of the passband.
 - Fixes including 10 kOhm pull-up resistors on Flash Pins, lowered pull up resistance to 1 kOhm on mode pin pullup to prevent metastable behaviour on boot, boost converter swapped to MAX8575, done pin pulled up instead of down, and swapped the power supply diode to B130-13-F for higher current capability.
 - Swapped LDOs in the power supply for availability, and lower supply noise.
 - Made MMCX connectors side mounted instead of front mounted.
@@ -50,7 +56,6 @@ The total transmission size, as well as the sample size and whether samples are 
 The Turtle GPS v2.0 does not work by default, as there are issues regarding the flash and power supply components on the board; these issues are resolved in version 2.1.
 
 # Todo
-- Update code to default the LoRa frequency to 401 MHz to 403 MHz and cascade the FIR (or implement a CIC) to allow for a sharper cutoff to be attained with the limited FPGA resources.
 - Program LoRa receiving capabilities into the FPGA to allow for remote shutdown with a unique user-defined code.
 - Optimise size, weight, and performance of the device
 - Test in orbit
