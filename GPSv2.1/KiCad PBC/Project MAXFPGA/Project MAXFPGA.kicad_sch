@@ -11899,7 +11899,7 @@
 	)
 	(text "Power Input\n"
 		(exclude_from_sim no)
-		(at 68.072 133.35 0)
+		(at 66.548 133.35 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11939,7 +11939,7 @@
 	)
 	(text "Band Pass Filter\n and Impedance Matching"
 		(exclude_from_sim no)
-		(at 693.928 252.73 0)
+		(at 690.626 252.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12456,12 +12456,6 @@
 		(uuid "30f0b0d7-25c4-4734-baff-0c24eb5cc790")
 	)
 	(junction
-		(at 621.03 241.3)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "31024fbc-d62a-46ba-b733-0059bcd4937b")
-	)
-	(junction
 		(at 137.16 322.58)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -12582,6 +12576,12 @@
 		(uuid "52721de7-c041-4bf8-a875-31fb320b2352")
 	)
 	(junction
+		(at 81.28 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "53884af2-a417-4651-a42c-2b0486384377")
+	)
+	(junction
 		(at 750.57 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -12634,12 +12634,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "61502f48-1c9d-48d7-a43f-ca21f0c007f6")
-	)
-	(junction
-		(at 78.74 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "63e60b14-026b-4f59-b943-71af4c66a6f4")
 	)
 	(junction
 		(at 73.66 322.58)
@@ -12736,6 +12730,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "801963ab-9a20-4eeb-819d-08885cab7142")
+	)
+	(junction
+		(at 77.47 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "807af6dd-2d0d-4aac-a7a1-3addccbbce55")
 	)
 	(junction
 		(at 723.9 346.71)
@@ -12978,12 +12978,6 @@
 		(uuid "aeb1004e-87c6-43a8-8d3c-865575bfde97")
 	)
 	(junction
-		(at 621.03 243.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b04f3166-f185-4ace-a24d-4cf67130cc0b")
-	)
-	(junction
 		(at 454.66 386.08)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -13050,12 +13044,6 @@
 		(uuid "c245afe1-f277-4f81-8677-dedbd35bca1b")
 	)
 	(junction
-		(at 83.82 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c2b592e2-d293-40b4-8ca1-55ed7f4c629e")
-	)
-	(junction
 		(at 444.5 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -13080,6 +13068,12 @@
 		(uuid "cbfb0836-b585-4aa6-9669-228701fa90d0")
 	)
 	(junction
+		(at 652.78 238.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ccb3d0ba-e9a3-4dfd-af08-f542915c6e37")
+	)
+	(junction
 		(at 632.46 139.7)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -13102,12 +13096,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d3ab063b-db26-46f1-b4c3-eaf177a3da85")
-	)
-	(junction
-		(at 86.36 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d48e56a7-1e43-48d2-8be9-d4fa9a75602c")
 	)
 	(junction
 		(at 726.44 248.92)
@@ -13248,7 +13236,7 @@
 		(uuid "f29f99ac-835b-4a4a-bf5b-a2b658f932b3")
 	)
 	(junction
-		(at 72.39 144.78)
+		(at 73.66 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f3243422-83f6-4ec8-b26b-5c84ebb41361")
@@ -13586,6 +13574,10 @@
 		(uuid "db3a84fd-63f2-448f-88ec-c75844c7fc70")
 	)
 	(no_connect
+		(at 572.77 287.02)
+		(uuid "de61d635-1a38-4962-8c9f-f6060ea3fb3e")
+	)
+	(no_connect
 		(at 320.04 332.74)
 		(uuid "e53c13ef-2b6a-4af4-a5b9-7042a28565af")
 	)
@@ -13696,16 +13688,6 @@
 			(type default)
 		)
 		(uuid "057541b1-dbd2-499c-ad36-1b4e93851e5a")
-	)
-	(wire
-		(pts
-			(xy 66.04 144.78) (xy 72.39 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05f200d8-8b4b-48f0-9a95-910237236069")
 	)
 	(wire
 		(pts
@@ -13866,6 +13848,16 @@
 			(type default)
 		)
 		(uuid "0b8f0cc3-7ea2-4e63-a76d-bba13960bdfa")
+	)
+	(wire
+		(pts
+			(xy 571.5 284.48) (xy 572.77 284.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c335049-74ec-4b4b-bab5-a538b4f5eba9")
 	)
 	(wire
 		(pts
@@ -14129,16 +14121,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 144.78) (xy 83.82 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "177f452e-9c68-484b-9b32-8165528171db")
-	)
-	(wire
-		(pts
 			(xy 695.96 346.71) (xy 716.28 346.71)
 		)
 		(stroke
@@ -14229,7 +14211,7 @@
 	)
 	(wire
 		(pts
-			(xy 662.94 236.22) (xy 657.86 236.22)
+			(xy 681.99 236.22) (xy 676.91 236.22)
 		)
 		(stroke
 			(width 0)
@@ -14419,16 +14401,6 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 144.78) (xy 86.36 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "253623db-2b59-4a85-99a0-e974bfe3e5b3")
-	)
-	(wire
-		(pts
 			(xy 713.74 433.07) (xy 722.63 433.07)
 		)
 		(stroke
@@ -14469,16 +14441,6 @@
 	)
 	(wire
 		(pts
-			(xy 621.03 241.3) (xy 621.03 243.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "28dc0f70-3dd4-4e34-a649-b58127e553e3")
-	)
-	(wire
-		(pts
 			(xy 441.96 233.68) (xy 448.31 233.68)
 		)
 		(stroke
@@ -14509,16 +14471,6 @@
 	)
 	(wire
 		(pts
-			(xy 711.2 212.09) (xy 711.2 228.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2a460a9f-6cae-40be-a041-6eb0c44237f3")
-	)
-	(wire
-		(pts
 			(xy 626.11 266.7) (xy 628.65 266.7)
 		)
 		(stroke
@@ -14546,16 +14498,6 @@
 			(type default)
 		)
 		(uuid "2daa128a-67e4-40f5-bc75-87fa37f753cb")
-	)
-	(wire
-		(pts
-			(xy 621.03 241.3) (xy 632.46 241.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e3add88-b7fa-46d7-85dc-35194b6cc50d")
 	)
 	(wire
 		(pts
@@ -14639,16 +14581,6 @@
 	)
 	(wire
 		(pts
-			(xy 709.93 236.22) (xy 711.2 236.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "343842ff-d332-47d9-84e4-56e056f05fef")
-	)
-	(wire
-		(pts
 			(xy 452.12 325.12) (xy 461.01 325.12)
 		)
 		(stroke
@@ -14659,7 +14591,7 @@
 	)
 	(wire
 		(pts
-			(xy 694.69 260.35) (xy 709.93 260.35)
+			(xy 694.69 260.35) (xy 706.12 260.35)
 		)
 		(stroke
 			(width 0)
@@ -14706,6 +14638,16 @@
 			(type default)
 		)
 		(uuid "36bdcdc1-9e39-4196-bb4b-aba9f84d2e09")
+	)
+	(wire
+		(pts
+			(xy 66.04 144.78) (xy 81.28 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36dae1dc-d2ea-4d75-ae2d-5cbeb3f7b8bd")
 	)
 	(wire
 		(pts
@@ -14756,6 +14698,16 @@
 			(type default)
 		)
 		(uuid "39cef512-0502-463c-8428-4d2009e91b5c")
+	)
+	(wire
+		(pts
+			(xy 652.78 238.76) (xy 660.4 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a5cda69-2b57-4b79-a7e4-11e5487cffd8")
 	)
 	(wire
 		(pts
@@ -15189,16 +15141,6 @@
 	)
 	(wire
 		(pts
-			(xy 645.16 233.68) (xy 659.13 233.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "503452cd-6bff-4cdc-a1f8-678ba10082aa")
-	)
-	(wire
-		(pts
 			(xy 441.96 198.12) (xy 444.5 198.12)
 		)
 		(stroke
@@ -15379,7 +15321,7 @@
 	)
 	(wire
 		(pts
-			(xy 688.34 212.09) (xy 697.23 212.09)
+			(xy 688.34 212.09) (xy 690.88 212.09)
 		)
 		(stroke
 			(width 0)
@@ -15509,7 +15451,7 @@
 	)
 	(wire
 		(pts
-			(xy 553.72 274.32) (xy 562.61 274.32)
+			(xy 554.99 274.32) (xy 562.61 274.32)
 		)
 		(stroke
 			(width 0)
@@ -15746,16 +15688,6 @@
 			(type default)
 		)
 		(uuid "703582bf-95f5-485d-b953-04d70dfb4a87")
-	)
-	(wire
-		(pts
-			(xy 621.03 236.22) (xy 650.24 236.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70528643-ba53-4044-9e9b-899865a045a3")
 	)
 	(wire
 		(pts
@@ -16129,13 +16061,23 @@
 	)
 	(wire
 		(pts
-			(xy 654.05 238.76) (xy 648.97 238.76)
+			(xy 673.1 238.76) (xy 668.02 238.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "8387d9ae-9b68-4f91-917d-650b46b37844")
+	)
+	(wire
+		(pts
+			(xy 702.31 212.09) (xy 702.31 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "840f917f-48da-478e-bea4-c021938c8f9f")
 	)
 	(wire
 		(pts
@@ -16189,16 +16131,6 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 144.78) (xy 78.74 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "874d9e83-1e7a-4070-9a01-495142fb1b95")
-	)
-	(wire
-		(pts
 			(xy 67.31 368.3) (xy 73.66 368.3)
 		)
 		(stroke
@@ -16206,16 +16138,6 @@
 			(type default)
 		)
 		(uuid "87d81bf9-40b8-4c79-8c6a-b97022ad1c8b")
-	)
-	(wire
-		(pts
-			(xy 570.23 287.02) (xy 572.77 287.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "87f42edb-d39b-4e6b-b30c-2e8c1009ae9b")
 	)
 	(wire
 		(pts
@@ -16279,7 +16201,7 @@
 	)
 	(wire
 		(pts
-			(xy 553.72 278.13) (xy 553.72 274.32)
+			(xy 554.99 276.86) (xy 554.99 274.32)
 		)
 		(stroke
 			(width 0)
@@ -16359,7 +16281,7 @@
 	)
 	(wire
 		(pts
-			(xy 618.49 243.84) (xy 621.03 243.84)
+			(xy 618.49 243.84) (xy 623.57 243.84)
 		)
 		(stroke
 			(width 0)
@@ -16426,6 +16348,16 @@
 			(type default)
 		)
 		(uuid "8de4c0f2-69c1-4481-9f8e-dd35deeb97f2")
+	)
+	(wire
+		(pts
+			(xy 571.5 284.48) (xy 571.5 287.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e30d929-e2e3-4ae4-ad38-97a36aa1a062")
 	)
 	(wire
 		(pts
@@ -16789,6 +16721,16 @@
 	)
 	(wire
 		(pts
+			(xy 711.2 236.22) (xy 702.31 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0cd5cc9-cb79-4228-bcc3-14aeb3d22d40")
+	)
+	(wire
+		(pts
 			(xy 452.12 292.1) (xy 473.71 292.1)
 		)
 		(stroke
@@ -16829,6 +16771,16 @@
 	)
 	(wire
 		(pts
+			(xy 621.03 236.22) (xy 669.29 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3070e4a-b7f3-40b0-ba95-668aef052e1d")
+	)
+	(wire
+		(pts
 			(xy 138.43 278.13) (xy 149.86 278.13)
 		)
 		(stroke
@@ -16859,7 +16811,7 @@
 	)
 	(wire
 		(pts
-			(xy 666.75 233.68) (xy 671.83 233.68)
+			(xy 685.8 233.68) (xy 690.88 233.68)
 		)
 		(stroke
 			(width 0)
@@ -16956,6 +16908,16 @@
 			(type default)
 		)
 		(uuid "a9801bca-9534-477c-87bf-557b639f134b")
+	)
+	(wire
+		(pts
+			(xy 711.2 228.6) (xy 706.12 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9ecdb4a-7a8d-47ad-91f2-c30c47678dd7")
 	)
 	(wire
 		(pts
@@ -17316,16 +17278,6 @@
 			(type default)
 		)
 		(uuid "b8760618-31d9-422e-95f3-4fe585051410")
-	)
-	(wire
-		(pts
-			(xy 621.03 238.76) (xy 621.03 241.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8a53810-d792-4e61-875f-6389fb60cf29")
 	)
 	(wire
 		(pts
@@ -17799,16 +17751,6 @@
 	)
 	(wire
 		(pts
-			(xy 709.93 236.22) (xy 709.93 260.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d0977a25-1731-4960-af60-dcdac4df1586")
-	)
-	(wire
-		(pts
 			(xy 130.81 193.04) (xy 124.46 193.04)
 		)
 		(stroke
@@ -17959,6 +17901,16 @@
 	)
 	(wire
 		(pts
+			(xy 706.12 228.6) (xy 706.12 260.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9f61689-ff03-428b-861e-e7a2a975b577")
+	)
+	(wire
+		(pts
 			(xy 444.5 243.84) (xy 444.5 236.22)
 		)
 		(stroke
@@ -17989,7 +17941,7 @@
 	)
 	(wire
 		(pts
-			(xy 621.03 238.76) (xy 641.35 238.76)
+			(xy 621.03 238.76) (xy 652.78 238.76)
 		)
 		(stroke
 			(width 0)
@@ -18089,7 +18041,7 @@
 	)
 	(wire
 		(pts
-			(xy 704.85 212.09) (xy 711.2 212.09)
+			(xy 698.5 212.09) (xy 702.31 212.09)
 		)
 		(stroke
 			(width 0)
@@ -18299,6 +18251,16 @@
 	)
 	(wire
 		(pts
+			(xy 645.16 233.68) (xy 678.18 233.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef8ccb63-a847-401f-8d64-e562567813c5")
+	)
+	(wire
+		(pts
 			(xy 444.5 198.12) (xy 444.5 187.96)
 		)
 		(stroke
@@ -18309,7 +18271,7 @@
 	)
 	(wire
 		(pts
-			(xy 618.49 241.3) (xy 621.03 241.3)
+			(xy 618.49 241.3) (xy 632.46 241.3)
 		)
 		(stroke
 			(width 0)
@@ -18369,6 +18331,16 @@
 	)
 	(wire
 		(pts
+			(xy 660.4 242.57) (xy 665.48 242.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f33a10fc-c859-42b1-a0ec-ad876aa175d7")
+	)
+	(wire
+		(pts
 			(xy 726.44 228.6) (xy 730.25 228.6)
 		)
 		(stroke
@@ -18406,16 +18378,6 @@
 			(type default)
 		)
 		(uuid "f444e207-45c2-4d97-8166-bb2efd79ebc9")
-	)
-	(wire
-		(pts
-			(xy 621.03 243.84) (xy 623.57 243.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f4758430-8b7a-40bb-ab41-31199755022a")
 	)
 	(wire
 		(pts
@@ -18486,6 +18448,16 @@
 			(type default)
 		)
 		(uuid "f86d1b28-2f8d-4403-9914-35375cadc4bb")
+	)
+	(wire
+		(pts
+			(xy 652.78 238.76) (xy 652.78 242.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8908e79-b1a2-4b6d-82c4-313913d6f42b")
 	)
 	(wire
 		(pts
@@ -21219,7 +21191,7 @@
 	)
 	(global_label "LORA Clock"
 		(shape input)
-		(at 572.77 284.48 180)
+		(at 571.5 284.48 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -21229,7 +21201,7 @@
 		)
 		(uuid "d01f01dc-3437-478d-a85c-44bcd0bed431")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 558.8991 284.48 0)
+			(at 557.6291 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21459,7 +21431,7 @@
 	)
 	(global_label "LORA Reset"
 		(shape input)
-		(at 553.72 274.32 180)
+		(at 554.99 274.32 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -21469,7 +21441,7 @@
 		)
 		(uuid "e38a7f24-4c57-458a-8ebd-7a36aed2f403")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 539.849 274.32 0)
+			(at 541.119 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22008,7 +21980,7 @@
 		(dnp no)
 		(polyline
 			(pts
-				(xy 43.4975 134.62) (xy 93.6625 134.62) (xy 93.6624 158.75) (xy 43.4974 158.75)
+				(xy 43.18 135.255) (xy 90.17 135.255) (xy 90.1699 159.385) (xy 43.1799 159.385)
 			)
 			(stroke
 				(width 0)
@@ -22413,7 +22385,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "01bd29de-b0d9-4256-944f-4367d0cf2793")
-		(property "Reference" "#PWR077"
+		(property "Reference" "#PWR076"
 			(at 487.68 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -22473,7 +22445,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR077")
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -22490,7 +22462,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "034942d6-89ac-4a81-a230-53338751bc34")
-		(property "Reference" "C26"
+		(property "Reference" "C25"
 			(at 150.622 324.104 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22554,7 +22526,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C26")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -22572,7 +22544,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "04c4049b-8144-4a8a-a2df-d94d1deadada")
-		(property "Reference" "#PWR073"
+		(property "Reference" "#PWR072"
 			(at 478.79 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -22632,7 +22604,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR073")
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -22728,7 +22700,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "069e27e2-2560-4b07-8d9e-e76db43e96db")
-		(property "Reference" "R33"
+		(property "Reference" "R31"
 			(at 631.698 334.01 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22790,7 +22762,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R33")
+					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -22807,7 +22779,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "071960de-0072-4bc5-9815-1104c52df988")
-		(property "Reference" "C84"
+		(property "Reference" "C83"
 			(at 659.638 249.428 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22871,7 +22843,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C84")
+					(reference "C83")
 					(unit 1)
 				)
 			)
@@ -22967,7 +22939,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "08a70ec2-2de4-495d-9405-88fbd5d6c550")
-		(property "Reference" "C48"
+		(property "Reference" "C47"
 			(at 309.88 238.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23031,7 +23003,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C48")
+					(reference "C47")
 					(unit 1)
 				)
 			)
@@ -23125,7 +23097,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "094f92c0-79e0-4ace-9635-2d35177ef135")
-		(property "Reference" "#PWR0119"
+		(property "Reference" "#PWR0117"
 			(at 680.72 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -23185,7 +23157,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR0119")
+					(reference "#PWR0117")
 					(unit 1)
 				)
 			)
@@ -23202,7 +23174,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "09d875d4-bba8-4309-811e-3dd41e84b65d")
-		(property "Reference" "#PWR074"
+		(property "Reference" "#PWR073"
 			(at 478.79 321.31 0)
 			(hide yes)
 			(show_name no)
@@ -23262,7 +23234,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR074")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -23279,7 +23251,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0a48cf3d-798c-4e93-9d92-db928df350b2")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR037"
 			(at 152.4 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -23339,7 +23311,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR038")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -23356,7 +23328,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0b53c30c-ac32-4078-9809-755b71c00faa")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR047"
 			(at 190.5 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -23416,7 +23388,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR048")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -23433,7 +23405,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0d145e2c-99d0-415e-8873-8eaa96ac5874")
-		(property "Reference" "C97"
+		(property "Reference" "C98"
 			(at 730.504 247.65 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23495,7 +23467,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C97")
+					(reference "C98")
 					(unit 1)
 				)
 			)
@@ -23513,7 +23485,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0da7dcb7-d5b4-4f26-8010-0bc928018aeb")
-		(property "Reference" "#PWR086"
+		(property "Reference" "#PWR085"
 			(at 567.69 355.6 0)
 			(hide yes)
 			(show_name no)
@@ -23573,7 +23545,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR086")
+					(reference "#PWR085")
 					(unit 1)
 				)
 			)
@@ -23669,7 +23641,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0e1da286-1e54-4cc8-9897-81bd9a06570c")
-		(property "Reference" "TP25"
+		(property "Reference" "TP24"
 			(at 704.85 127.762 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23731,7 +23703,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "TP25")
+					(reference "TP24")
 					(unit 1)
 				)
 			)
@@ -23826,7 +23798,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0e6040bb-1134-4a3b-83ae-5797dc8fc487")
-		(property "Reference" "R30"
+		(property "Reference" "R26"
 			(at 615.696 377.444 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23888,7 +23860,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R30")
+					(reference "R26")
 					(unit 1)
 				)
 			)
@@ -23905,7 +23877,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0ec54c60-5273-4c95-a320-2b4463bd6be3")
-		(property "Reference" "R53"
+		(property "Reference" "R52"
 			(at 731.52 257.81 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23969,7 +23941,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R53")
+					(reference "R52")
 					(unit 1)
 				)
 			)
@@ -23977,7 +23949,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 654.05 238.76 0)
+		(at 673.1 238.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23986,8 +23958,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0fe1894b-68ed-4d43-b096-33288f61e271")
-		(property "Reference" "#PWR0111"
-			(at 654.05 245.11 0)
+		(property "Reference" "#PWR0116"
+			(at 673.1 245.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23998,7 +23970,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 657.352 240.538 0)
+			(at 676.402 240.538 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24008,7 +23980,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 654.05 238.76 0)
+			(at 673.1 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24019,7 +23991,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 654.05 238.76 0)
+			(at 673.1 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24030,7 +24002,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 654.05 238.76 0)
+			(at 673.1 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24046,7 +24018,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR0111")
+					(reference "#PWR0116")
 					(unit 1)
 				)
 			)
@@ -24064,7 +24036,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0ff46cfe-7245-4611-ad37-7e835d889974")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR043"
 			(at 166.37 336.55 0)
 			(hide yes)
 			(show_name no)
@@ -24124,7 +24096,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR044")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -24573,7 +24545,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "129d069b-3a8d-4c50-badf-b94866e3a934")
-		(property "Reference" "#PWR083"
+		(property "Reference" "#PWR082"
 			(at 557.53 355.6 0)
 			(hide yes)
 			(show_name no)
@@ -24633,7 +24605,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR083")
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
@@ -24650,7 +24622,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "13679d30-89d4-4144-8d01-72aa4de5e551")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR044"
 			(at 167.64 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -24710,7 +24682,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR045")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -24727,7 +24699,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1413ae06-ffce-444f-a16f-89940e4aa3ae")
-		(property "Reference" "C19"
+		(property "Reference" "C18"
 			(at 135.128 244.348 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24789,7 +24761,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C19")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -24807,7 +24779,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1418262f-4773-46dd-8b8b-0619b2873f5a")
-		(property "Reference" "C34"
+		(property "Reference" "C33"
 			(at 170.18 325.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24871,7 +24843,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C34")
+					(reference "C33")
 					(unit 1)
 				)
 			)
@@ -25543,7 +25515,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 86.36 148.59 180)
+		(at 81.28 148.59 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25552,8 +25524,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "145181f5-4509-48e3-823d-f5525b0af921")
-		(property "Reference" "C13"
-			(at 90.932 146.304 0)
+		(property "Reference" "C11"
+			(at 85.852 146.304 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25564,7 +25536,7 @@
 			)
 		)
 		(property "Value" "47uF"
-			(at 91.948 151.13 0)
+			(at 86.868 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25575,7 +25547,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 85.3948 144.78 0)
+			(at 80.3148 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25586,7 +25558,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 148.59 0)
+			(at 81.28 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25597,7 +25569,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 86.36 148.59 0)
+			(at 81.28 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25616,7 +25588,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C13")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -25634,7 +25606,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "153aa1f9-d383-45ac-8023-19a8fe5a053f")
-		(property "Reference" "#PWR097"
+		(property "Reference" "#PWR095"
 			(at 600.71 406.4 0)
 			(hide yes)
 			(show_name no)
@@ -25694,88 +25666,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR097")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 78.74 148.59 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1563d115-3d5a-457f-8bea-4b5c99746373")
-		(property "Reference" "C11"
-			(at 82.804 146.558 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "330uF"
-			(at 85.09 151.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
-			(at 77.7748 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 78.74 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 78.74 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "cd424a41-8880-4fb3-a72f-c681371f5ffc")
-		)
-		(pin "1"
-			(uuid "f6776b1c-f2a9-4a90-a922-0c7d46b37bad")
-		)
-		(instances
-			(project "Project MAXFPGA"
-				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C11")
+					(reference "#PWR095")
 					(unit 1)
 				)
 			)
@@ -25792,7 +25683,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "15c293fd-ee87-4720-a460-c41daba5e1fd")
-		(property "Reference" "C53"
+		(property "Reference" "C52"
 			(at 463.804 391.668 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25856,7 +25747,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C53")
+					(reference "C52")
 					(unit 1)
 				)
 			)
@@ -25955,7 +25846,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "168a81ba-b805-4a95-965d-1e88b014f010")
-		(property "Reference" "#PWR064"
+		(property "Reference" "#PWR063"
 			(at 450.85 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -26015,7 +25906,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR064")
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -26032,7 +25923,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "17177503-baf8-441b-8102-9bd676d92d86")
-		(property "Reference" "C95"
+		(property "Reference" "C96"
 			(at 726.694 233.68 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26094,7 +25985,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C95")
+					(reference "C96")
 					(unit 1)
 				)
 			)
@@ -26111,7 +26002,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "17424798-f14a-4c00-adc1-c4ff06ff3068")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR035"
 			(at 146.05 384.81 0)
 			(hide yes)
 			(show_name no)
@@ -26171,7 +26062,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR036")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -26188,7 +26079,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "17d0f36e-edad-4205-a89d-844c7b465d76")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR033"
 			(at 139.7 384.81 0)
 			(hide yes)
 			(show_name no)
@@ -26248,7 +26139,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR034")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -26343,7 +26234,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1978552f-23d2-459f-b9d7-27fcd6035d0b")
-		(property "Reference" "#PWR0113"
+		(property "Reference" "#PWR0111"
 			(at 655.32 436.88 0)
 			(hide yes)
 			(show_name no)
@@ -26403,7 +26294,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR0113")
+					(reference "#PWR0111")
 					(unit 1)
 				)
 			)
@@ -26420,7 +26311,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1c1a05cf-f69d-44fb-b44e-0f681e8dcf9b")
-		(property "Reference" "C98"
+		(property "Reference" "C99"
 			(at 749.808 233.934 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26484,7 +26375,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C98")
+					(reference "C99")
 					(unit 1)
 				)
 			)
@@ -26492,7 +26383,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 553.72 281.94 0)
+		(at 554.99 280.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26502,7 +26393,7 @@
 		(dnp no)
 		(uuid "1c559005-9627-4f55-8c73-e3e09a660689")
 		(property "Reference" "R18"
-			(at 556.514 280.924 0)
+			(at 550.672 279.146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26512,7 +26403,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 557.022 283.21 0)
+			(at 550.418 281.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26522,7 +26413,7 @@
 			)
 		)
 		(property "Footprint" "Resistors:RESC1005X40N"
-			(at 551.942 281.94 90)
+			(at 553.212 280.67 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26533,7 +26424,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 553.72 281.94 0)
+			(at 554.99 280.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26544,7 +26435,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 553.72 281.94 0)
+			(at 554.99 280.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26580,7 +26471,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1c880d02-6215-480c-b9b1-1e1514c85d24")
-		(property "Reference" "#PWR062"
+		(property "Reference" "#PWR061"
 			(at 450.85 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -26640,7 +26531,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR062")
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -26738,7 +26629,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1ebb1e19-4057-4e38-9538-2c08eef46156")
-		(property "Reference" "#PWR098"
+		(property "Reference" "#PWR097"
 			(at 609.6 393.7 0)
 			(hide yes)
 			(show_name no)
@@ -26798,7 +26689,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR098")
+					(reference "#PWR097")
 					(unit 1)
 				)
 			)
@@ -26815,7 +26706,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1f40b5c5-c621-4afe-a1c3-d4abff2bc8eb")
-		(property "Reference" "TP23"
+		(property "Reference" "TP22"
 			(at 701.04 105.918 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26877,7 +26768,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "TP23")
+					(reference "TP22")
 					(unit 1)
 				)
 			)
@@ -26894,7 +26785,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1ff3a3c5-2394-4558-8a0a-de18430cfb22")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR032"
 			(at 139.7 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -26954,7 +26845,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR033")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -26971,7 +26862,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "204d23ad-bc70-4c91-acb8-95a3291c8292")
-		(property "Reference" "C87"
+		(property "Reference" "C86"
 			(at 669.798 210.82 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27033,7 +26924,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C87")
+					(reference "C86")
 					(unit 1)
 				)
 			)
@@ -27050,7 +26941,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "219f3a86-31fa-4cc8-a353-18d877b490ea")
-		(property "Reference" "R31"
+		(property "Reference" "R32"
 			(at 633.984 286.512 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27114,7 +27005,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R31")
+					(reference "R32")
 					(unit 1)
 				)
 			)
@@ -27131,7 +27022,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "222f5a31-d162-4dc3-affe-1f03d38140cb")
-		(property "Reference" "#PWR0103"
+		(property "Reference" "#PWR0102"
 			(at 632.46 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -27191,7 +27082,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR0103")
+					(reference "#PWR0102")
 					(unit 1)
 				)
 			)
@@ -27364,7 +27255,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "23c5c0f9-c83f-4c64-ae77-a0faf2fa3025")
-		(property "Reference" "R42"
+		(property "Reference" "R41"
 			(at 702.818 336.55 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27426,7 +27317,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R42")
+					(reference "R41")
 					(unit 1)
 				)
 			)
@@ -27443,7 +27334,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "24cff21a-4185-45bc-830c-921cf30732e8")
-		(property "Reference" "C92"
+		(property "Reference" "C94"
 			(at 700.024 262.128 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27507,7 +27398,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C92")
+					(reference "C94")
 					(unit 1)
 				)
 			)
@@ -27524,7 +27415,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "24d4720b-37cc-434a-a36c-6f2e76a7823f")
-		(property "Reference" "#PWR095"
+		(property "Reference" "#PWR094"
 			(at 594.36 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -27584,7 +27475,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR095")
+					(reference "#PWR094")
 					(unit 1)
 				)
 			)
@@ -27601,7 +27492,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "24f66c64-22d2-4b45-a0d7-796b59fba124")
-		(property "Reference" "TP22"
+		(property "Reference" "TP25"
 			(at 717.55 342.138 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27663,7 +27554,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "TP22")
+					(reference "TP25")
 					(unit 1)
 				)
 			)
@@ -27680,7 +27571,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2614303a-75a7-4137-9ada-b872baa9451a")
-		(property "Reference" "#PWR057"
+		(property "Reference" "#PWR056"
 			(at 311.15 384.81 0)
 			(hide yes)
 			(show_name no)
@@ -27740,7 +27631,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR057")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -27757,7 +27648,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "275ae494-fd30-4791-bd20-549631564a66")
-		(property "Reference" "#PWR059"
+		(property "Reference" "#PWR058"
 			(at 317.5 402.59 0)
 			(hide yes)
 			(show_name no)
@@ -27817,7 +27708,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR059")
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -27834,7 +27725,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2812cfc4-8f7c-4fc4-8858-ca59f97b3f3d")
-		(property "Reference" "#PWR088"
+		(property "Reference" "#PWR087"
 			(at 575.31 355.6 0)
 			(hide yes)
 			(show_name no)
@@ -27894,7 +27785,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR088")
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)
@@ -27911,7 +27802,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "28146bd4-2ef3-46de-af5d-63ba860ec1ad")
-		(property "Reference" "C49"
+		(property "Reference" "C48"
 			(at 453.644 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27975,7 +27866,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C49")
+					(reference "C48")
 					(unit 1)
 				)
 			)
@@ -28071,7 +27962,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2873f9ee-40c9-4c27-b508-58c510918e4b")
-		(property "Reference" "R40"
+		(property "Reference" "R39"
 			(at 674.624 276.606 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28135,7 +28026,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R40")
+					(reference "R39")
 					(unit 1)
 				)
 			)
@@ -28230,7 +28121,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2b274f42-d75a-447c-8a0e-6ec4c85aab15")
-		(property "Reference" "R39"
+		(property "Reference" "R38"
 			(at 664.464 279.146 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28294,7 +28185,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R39")
+					(reference "R38")
 					(unit 1)
 				)
 			)
@@ -28311,7 +28202,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2ba84268-3bd1-4a28-ad7a-9533d4ecc061")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR024"
 			(at 124.46 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -28371,7 +28262,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR025")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -28388,7 +28279,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2bea8c8a-bb9b-493a-b15c-7f6f3c91ea74")
-		(property "Reference" "#PWR066"
+		(property "Reference" "#PWR065"
 			(at 461.01 337.82 0)
 			(hide yes)
 			(show_name no)
@@ -28448,7 +28339,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR066")
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)
@@ -28466,7 +28357,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2c65630f-cfb3-409d-9d98-da5732dce9f6")
-		(property "Reference" "C90"
+		(property "Reference" "C92"
 			(at 693.928 428.244 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28530,7 +28421,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C90")
+					(reference "C92")
 					(unit 1)
 				)
 			)
@@ -28547,7 +28438,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2db3d484-5148-4553-b3a9-bc463ab0f01c")
-		(property "Reference" "R52"
+		(property "Reference" "R51"
 			(at 731.774 119.126 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28611,7 +28502,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R52")
+					(reference "R51")
 					(unit 1)
 				)
 			)
@@ -28629,7 +28520,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2ea54d7a-25b9-4dfe-9028-82286fb59e3d")
-		(property "Reference" "#PWR090"
+		(property "Reference" "#PWR089"
 			(at 579.12 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -28689,7 +28580,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR090")
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -28706,7 +28597,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2ec2ad62-7b29-436a-a6ff-796fa40d3edd")
-		(property "Reference" "#PWR0128"
+		(property "Reference" "#PWR0126"
 			(at 717.55 392.43 0)
 			(hide yes)
 			(show_name no)
@@ -28766,85 +28657,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR0128")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 570.23 294.64 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2f59b206-0724-47ba-8459-21a6033f98d6")
-		(property "Reference" "#PWR087"
-			(at 570.23 300.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 570.23 299.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 570.23 294.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 570.23 294.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 570.23 294.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "28cc274f-0ac7-4785-97dd-cad0409cf321")
-		)
-		(instances
-			(project "Project MAXFPGA"
-				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR087")
+					(reference "#PWR0126")
 					(unit 1)
 				)
 			)
@@ -28861,7 +28674,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "316391a7-ef43-4983-aaef-52e341c0843d")
-		(property "Reference" "C88"
+		(property "Reference" "C87"
 			(at 675.132 259.08 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28923,7 +28736,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C88")
+					(reference "C87")
 					(unit 1)
 				)
 			)
@@ -29019,7 +28832,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "335926f8-ce54-47f6-ae29-33dc22863d80")
-		(property "Reference" "C105"
+		(property "Reference" "C106"
 			(at 773.938 100.584 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29083,7 +28896,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C105")
+					(reference "C106")
 					(unit 1)
 				)
 			)
@@ -29100,7 +28913,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "35c25f4d-0edf-441c-af3e-f78c8f1c7eab")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR026"
 			(at 128.27 246.38 0)
 			(hide yes)
 			(show_name no)
@@ -29160,7 +28973,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR027")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -29177,7 +28990,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "36eb6564-4834-4e63-84b8-349635dd0a2e")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR028"
 			(at 132.08 387.35 0)
 			(hide yes)
 			(show_name no)
@@ -29237,7 +29050,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR029")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -29331,7 +29144,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "371ccf22-ea7b-4739-80a9-f534b60f7812")
-		(property "Reference" "C101"
+		(property "Reference" "C102"
 			(at 758.698 103.124 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29395,7 +29208,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C101")
+					(reference "C102")
 					(unit 1)
 				)
 			)
@@ -29412,7 +29225,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3780c276-0696-45e1-893e-2871b64f5b9b")
-		(property "Reference" "R43"
+		(property "Reference" "R42"
 			(at 707.39 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29476,7 +29289,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R43")
+					(reference "R42")
 					(unit 1)
 				)
 			)
@@ -29572,7 +29385,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3844c5c0-c34b-41fe-aedb-dc665af869bf")
-		(property "Reference" "#PWR052"
+		(property "Reference" "#PWR051"
 			(at 287.02 295.91 0)
 			(hide yes)
 			(show_name no)
@@ -29632,7 +29445,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR052")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -29728,7 +29541,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "39611ed0-d04a-444d-b1fc-34c907aed6b1")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR046"
 			(at 182.88 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -29788,7 +29601,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR047")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -29805,7 +29618,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "39cea8a8-2dc0-4519-a418-5e8286fe13cd")
-		(property "Reference" "#PWR071"
+		(property "Reference" "#PWR070"
 			(at 476.25 355.6 0)
 			(hide yes)
 			(show_name no)
@@ -29866,7 +29679,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR071")
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -29961,7 +29774,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3bf42248-406f-41d6-b632-4a546f24748d")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR031"
 			(at 138.43 292.1 0)
 			(hide yes)
 			(show_name no)
@@ -30021,7 +29834,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR032")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -30038,7 +29851,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3c6a836b-f36b-4099-afd6-afce8a5ff6b8")
-		(property "Reference" "C37"
+		(property "Reference" "C36"
 			(at 188.468 204.978 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30102,7 +29915,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C37")
+					(reference "C36")
 					(unit 1)
 				)
 			)
@@ -30356,7 +30169,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3ebc151f-93de-4ca1-8c29-d3ec71bbb09d")
-		(property "Reference" "#PWR054"
+		(property "Reference" "#PWR053"
 			(at 298.45 306.07 0)
 			(hide yes)
 			(show_name no)
@@ -30416,7 +30229,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR054")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -30672,83 +30485,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 78.74 152.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "40d9640d-f407-4b5b-9df5-461785df4868")
-		(property "Reference" "#PWR016"
-			(at 78.74 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 78.74 156.464 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 78.74 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 78.74 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 78.74 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "24c751c7-8d2e-4bd5-b300-cdecce2e5ec6")
-		)
-		(instances
-			(project "Project MAXFPGA"
-				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR016")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 562.61 349.25 0)
 		(unit 1)
 		(body_style 1)
@@ -30759,7 +30495,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "40f1eebb-1799-4f6d-b71e-7925efac658a")
-		(property "Reference" "#PWR084"
+		(property "Reference" "#PWR083"
 			(at 562.61 355.6 0)
 			(hide yes)
 			(show_name no)
@@ -30819,7 +30555,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR084")
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -30908,7 +30644,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 645.16 238.76 90)
+		(at 664.21 238.76 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -30917,8 +30653,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "42734345-f048-443c-bbc9-6c4aa973bf5d")
-		(property "Reference" "C79"
-			(at 648.208 237.49 90)
+		(property "Reference" "C84"
+			(at 667.258 237.49 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30928,7 +30664,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 649.478 240.03 90)
+			(at 668.528 240.03 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30938,7 +30674,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 648.97 237.7948 0)
+			(at 668.02 237.7948 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30949,7 +30685,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 645.16 238.76 0)
+			(at 664.21 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30960,7 +30696,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 645.16 238.76 0)
+			(at 664.21 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30979,7 +30715,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C79")
+					(reference "C84")
 					(unit 1)
 				)
 			)
@@ -31076,7 +30812,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4485c40f-03af-4426-bece-a4972b2cd9ec")
-		(property "Reference" "C104"
+		(property "Reference" "C105"
 			(at 767.842 233.934 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31140,7 +30876,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C104")
+					(reference "C105")
 					(unit 1)
 				)
 			)
@@ -31395,7 +31131,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4697e7d0-9645-44fe-9161-92eeea662400")
-		(property "Reference" "R25"
+		(property "Reference" "R24"
 			(at 575.564 379.222 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31457,7 +31193,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R25")
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -31475,7 +31211,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "46f31417-3a23-4117-8082-240cbc14582e")
-		(property "Reference" "#PWR0120"
+		(property "Reference" "#PWR0119"
 			(at 689.61 440.69 0)
 			(hide yes)
 			(show_name no)
@@ -31535,7 +31271,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR0120")
+					(reference "#PWR0119")
 					(unit 1)
 				)
 			)
@@ -31552,7 +31288,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "471d7076-3505-48de-acb5-76c81b2c1297")
-		(property "Reference" "C44"
+		(property "Reference" "C43"
 			(at 292.1 295.402 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31616,7 +31352,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C44")
+					(reference "C43")
 					(unit 1)
 				)
 			)
@@ -31633,7 +31369,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4756022f-99f6-40b2-8092-0ad36be5c08d")
-		(property "Reference" "C103"
+		(property "Reference" "C104"
 			(at 767.588 123.698 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31697,7 +31433,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C103")
+					(reference "C104")
 					(unit 1)
 				)
 			)
@@ -31949,7 +31685,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4c09deff-c926-41c3-b437-f6fb92cc7a44")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR050"
 			(at 281.94 372.11 0)
 			(hide yes)
 			(show_name no)
@@ -32009,7 +31745,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR051")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -32026,7 +31762,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4c10fe2b-8eb5-4686-af79-154ba4878f96")
-		(property "Reference" "C64"
+		(property "Reference" "C63"
 			(at 570.738 262.89 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32088,7 +31824,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C64")
+					(reference "C63")
 					(unit 1)
 				)
 			)
@@ -32105,7 +31841,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4c3bf4a8-4a15-4d45-b304-d36051f68bb7")
-		(property "Reference" "C94"
+		(property "Reference" "C95"
 			(at 723.9 348.488 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32169,7 +31905,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C94")
+					(reference "C95")
 					(unit 1)
 				)
 			)
@@ -32186,7 +31922,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4cdc431b-3053-4da3-b5e4-3e2d2b731b0e")
-		(property "Reference" "#PWR0126"
+		(property "Reference" "#PWR0125"
 			(at 715.01 414.02 0)
 			(hide yes)
 			(show_name no)
@@ -32246,7 +31982,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR0126")
+					(reference "#PWR0125")
 					(unit 1)
 				)
 			)
@@ -32263,7 +31999,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4d930b3e-1131-4958-abc1-493204eb71c5")
-		(property "Reference" "C58"
+		(property "Reference" "C57"
 			(at 481.838 310.388 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32327,7 +32063,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C58")
+					(reference "C57")
 					(unit 1)
 				)
 			)
@@ -32438,7 +32174,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4db8a4a5-61f1-404d-aafc-251cc4461960")
-		(property "Reference" "C83"
+		(property "Reference" "C81"
 			(at 652.272 210.82 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32500,7 +32236,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C83")
+					(reference "C81")
 					(unit 1)
 				)
 			)
@@ -32517,7 +32253,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4e9d0391-5fc5-4c59-bebf-37d83579b64a")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR021"
 			(at 107.95 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -32577,7 +32313,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR022")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -33007,7 +32743,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "529eeae0-2b66-4c7a-aa0f-336ac5237284")
-		(property "Reference" "#PWR068"
+		(property "Reference" "#PWR067"
 			(at 467.36 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -33067,7 +32803,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR068")
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -33325,7 +33061,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "53d68e01-06bd-44a9-87ca-c2aec320be8f")
-		(property "Reference" "R38"
+		(property "Reference" "R37"
 			(at 653.796 120.65 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33389,7 +33125,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R38")
+					(reference "R37")
 					(unit 1)
 				)
 			)
@@ -33494,7 +33230,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5532ef69-67f4-4396-b934-85430332607b")
-		(property "Reference" "C17"
+		(property "Reference" "C16"
 			(at 124.968 204.978 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33558,7 +33294,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C17")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -33810,7 +33546,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "564ce265-0a70-4db6-b16b-7ac0a59a6dfb")
-		(property "Reference" "C55"
+		(property "Reference" "C54"
 			(at 470.408 142.748 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33874,7 +33610,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C55")
+					(reference "C54")
 					(unit 1)
 				)
 			)
@@ -33968,7 +33704,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "56f1fd0d-97a9-4239-a954-7622b1a1737c")
-		(property "Reference" "C35"
+		(property "Reference" "C34"
 			(at 173.228 204.978 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34032,7 +33768,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C35")
+					(reference "C34")
 					(unit 1)
 				)
 			)
@@ -34049,7 +33785,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "570ddd1d-0502-4ce1-ad8e-831fc717d81a")
-		(property "Reference" "R37"
+		(property "Reference" "R36"
 			(at 651.764 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34111,7 +33847,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R37")
+					(reference "R36")
 					(unit 1)
 				)
 			)
@@ -34128,7 +33864,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "57895592-2c74-4b86-999c-fc07856680b0")
-		(property "Reference" "C20"
+		(property "Reference" "C19"
 			(at 128.778 374.904 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34192,7 +33928,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C20")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -34301,7 +34037,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5a4ebab2-37fb-4551-a38e-7e31f9871131")
-		(property "Reference" "C42"
+		(property "Reference" "C41"
 			(at 282.448 283.464 0)
 			(hide yes)
 			(show_name no)
@@ -34367,7 +34103,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C42")
+					(reference "C41")
 					(unit 1)
 				)
 			)
@@ -34385,7 +34121,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5bd62452-feb1-43e6-aa20-bb1f827234ce")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR036"
 			(at 149.86 292.1 0)
 			(hide yes)
 			(show_name no)
@@ -34445,7 +34181,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR037")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -34701,7 +34437,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5efbf67c-e455-4e4e-80c8-001348759ae4")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR038"
 			(at 152.4 384.81 0)
 			(hide yes)
 			(show_name no)
@@ -34761,7 +34497,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR039")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -34778,7 +34514,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5f9c1e23-3b48-4a85-85a7-bbf12789abe6")
-		(property "Reference" "#PWR0116"
+		(property "Reference" "#PWR0113"
 			(at 665.48 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -34838,7 +34574,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR0116")
+					(reference "#PWR0113")
 					(unit 1)
 				)
 			)
@@ -35092,7 +34828,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "61760d7e-e84b-48f0-8031-db7d38c9b97d")
-		(property "Reference" "C86"
+		(property "Reference" "C85"
 			(at 661.162 261.874 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35156,7 +34892,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C86")
+					(reference "C85")
 					(unit 1)
 				)
 			)
@@ -35173,7 +34909,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "61d1747d-cf68-4f33-99c7-9beffb3128b6")
-		(property "Reference" "R46"
+		(property "Reference" "R45"
 			(at 711.708 374.65 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35235,7 +34971,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R46")
+					(reference "R45")
 					(unit 1)
 				)
 			)
@@ -35252,7 +34988,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "63b98a8e-1b54-4da4-8276-64e173069732")
-		(property "Reference" "#PWR069"
+		(property "Reference" "#PWR068"
 			(at 467.36 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -35312,88 +35048,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR069")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 570.23 290.83 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "63be9e2c-0c8f-4f3f-b3b5-22ef44da8baa")
-		(property "Reference" "R23"
-			(at 571.5 289.814 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100k"
-			(at 571.5 292.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistors:RESC1005X40N"
-			(at 572.008 290.83 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 570.23 290.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 570.23 290.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "de3365a4-29db-4204-87f6-73ea38bec7b0")
-		)
-		(pin "2"
-			(uuid "6d88ed76-7f0e-4dda-a478-62c73da29d18")
-		)
-		(instances
-			(project "Project MAXFPGA"
-				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R23")
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
@@ -35410,7 +35065,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "63d5d422-4f3d-45ae-ab4b-ee9e093b5f49")
-		(property "Reference" "R34"
+		(property "Reference" "R33"
 			(at 644.144 284.226 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35474,7 +35129,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R34")
+					(reference "R33")
 					(unit 1)
 				)
 			)
@@ -35570,7 +35225,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "67832075-6296-44ea-918a-1c155a8c03bc")
-		(property "Reference" "#PWR0101"
+		(property "Reference" "#PWR0100"
 			(at 628.65 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -35630,7 +35285,86 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR0101")
+					(reference "#PWR0100")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 656.59 242.57 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "689b9bbc-8b48-411d-bb81-1f8b3ace05a1")
+		(property "Reference" "C82"
+			(at 660.146 241.3 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "47pF"
+			(at 660.908 243.84 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 660.4 241.6048 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 656.59 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 656.59 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3fb550eb-440a-4d2a-b508-e6ee1229c16c")
+		)
+		(pin "2"
+			(uuid "d92205bc-23f8-4475-81da-98f931c4537d")
+		)
+		(instances
+			(project "Project MAXFPGA"
+				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
+					(reference "C82")
 					(unit 1)
 				)
 			)
@@ -35647,7 +35381,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "68b6aced-b2cd-4e64-a041-c839801120da")
-		(property "Reference" "C14"
+		(property "Reference" "C13"
 			(at 115.316 243.078 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35711,7 +35445,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C14")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -35806,7 +35540,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "69ab3cb3-533b-420e-b240-67b5785f32ae")
-		(property "Reference" "C57"
+		(property "Reference" "C56"
 			(at 479.044 212.598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35870,7 +35604,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C57")
+					(reference "C56")
 					(unit 1)
 				)
 			)
@@ -35967,7 +35701,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6a76c2ea-ce9a-4039-9a64-c2d2887a5057")
-		(property "Reference" "#PWR063"
+		(property "Reference" "#PWR062"
 			(at 450.85 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -36027,7 +35761,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR063")
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -36045,7 +35779,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6a9c1573-bc9d-4f20-8585-0c29cfc9297f")
-		(property "Reference" "U15"
+		(property "Reference" "U10"
 			(at 665.48 336.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36127,7 +35861,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "U15")
+					(reference "U10")
 					(unit 1)
 				)
 			)
@@ -36221,7 +35955,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6fb7ac6f-222b-467f-90d1-3537d784ff80")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR022"
 			(at 115.57 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -36281,7 +36015,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR023")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -36298,7 +36032,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "70272902-449f-428c-8cb4-67573d380775")
-		(property "Reference" "C18"
+		(property "Reference" "C17"
 			(at 129.286 279.654 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36362,7 +36096,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C18")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -36370,7 +36104,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 72.39 148.59 180)
+		(at 73.66 148.59 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -36380,7 +36114,7 @@
 		(dnp no)
 		(uuid "71e1607e-e702-4e13-9bf8-a050b2be921d")
 		(property "Reference" "C9"
-			(at 75.692 146.558 0)
+			(at 76.962 146.558 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36391,7 +36125,7 @@
 			)
 		)
 		(property "Value" "4.7uF"
-			(at 77.978 151.13 0)
+			(at 79.248 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36402,7 +36136,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 71.4248 144.78 0)
+			(at 72.6948 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36413,7 +36147,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 148.59 0)
+			(at 73.66 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36424,7 +36158,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 72.39 148.59 0)
+			(at 73.66 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36530,7 +36264,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 662.94 233.68 90)
+		(at 681.99 233.68 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -36539,8 +36273,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7376c252-ecd0-4c66-8769-8c512ac3def7")
-		(property "Reference" "C85"
-			(at 666.242 232.664 90)
+		(property "Reference" "C90"
+			(at 685.292 232.664 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36550,7 +36284,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 667.258 234.95 90)
+			(at 686.308 234.95 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36560,7 +36294,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 666.75 232.7148 0)
+			(at 685.8 232.7148 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36571,7 +36305,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 662.94 233.68 0)
+			(at 681.99 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36582,7 +36316,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 662.94 233.68 0)
+			(at 681.99 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36601,7 +36335,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C85")
+					(reference "C90")
 					(unit 1)
 				)
 			)
@@ -36619,7 +36353,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "74014b89-fdd8-4ca0-9df5-b74416df636b")
-		(property "Reference" "U12"
+		(property "Reference" "U13"
 			(at 694.69 163.4646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36690,7 +36424,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "U12")
+					(reference "U13")
 					(unit 1)
 				)
 			)
@@ -36708,7 +36442,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7469e677-05cb-4a48-9c99-22af26d4f1b2")
-		(property "Reference" "U11"
+		(property "Reference" "U12"
 			(at 680.72 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36910,7 +36644,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "U11")
+					(reference "U12")
 					(unit 1)
 				)
 			)
@@ -36927,7 +36661,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "74d82e1b-7fcc-4e9e-b208-d25ff7240fcc")
-		(property "Reference" "C33"
+		(property "Reference" "C32"
 			(at 165.608 204.978 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36991,7 +36725,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C33")
+					(reference "C32")
 					(unit 1)
 				)
 			)
@@ -37009,7 +36743,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "74e58ba1-eb96-4839-a61c-eabfd8b6f62f")
-		(property "Reference" "U10"
+		(property "Reference" "U11"
 			(at 647.7 421.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37077,7 +36811,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "U10")
+					(reference "U11")
 					(unit 1)
 				)
 			)
@@ -37094,7 +36828,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7509b756-5640-4291-bf60-7fd739d55b30")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR055"
 			(at 311.15 339.09 0)
 			(hide yes)
 			(show_name no)
@@ -37154,7 +36888,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR056")
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -37250,7 +36984,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "762fa523-6728-4448-a38f-0fea240a9a45")
-		(property "Reference" "#PWR0123"
+		(property "Reference" "#PWR0128"
 			(at 723.9 360.68 0)
 			(hide yes)
 			(show_name no)
@@ -37310,7 +37044,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR0123")
+					(reference "#PWR0128")
 					(unit 1)
 				)
 			)
@@ -37408,7 +37142,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "785bd9da-fed7-483b-8b73-2edb04472f6d")
-		(property "Reference" "#PWR072"
+		(property "Reference" "#PWR071"
 			(at 471.17 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -37468,7 +37202,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR072")
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -37485,7 +37219,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "78da29d0-67fa-4a4f-b9a4-b61a3677d683")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR049"
 			(at 269.24 367.03 0)
 			(hide yes)
 			(show_name no)
@@ -37545,7 +37279,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR050")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -37562,7 +37296,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "79dbeaf1-183f-4d7d-8674-6ecf9c353269")
-		(property "Reference" "C39"
+		(property "Reference" "C38"
 			(at 251.206 345.948 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37626,7 +37360,84 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C39")
+					(reference "C38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 665.48 242.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "79fbfbb2-846b-4f12-b6f0-d018edb73ecf")
+		(property "Reference" "#PWR0114"
+			(at 665.48 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 668.782 244.348 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 665.48 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 665.48 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 665.48 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5933595f-0cba-4829-a02d-fbbe8a562337")
+		)
+		(instances
+			(project "Project MAXFPGA"
+				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
+					(reference "#PWR0114")
 					(unit 1)
 				)
 			)
@@ -37799,7 +37610,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7af05e29-b2a5-4727-a746-d905e030e1ea")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR039"
 			(at 153.67 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -37859,7 +37670,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR040")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -37867,7 +37678,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 83.82 144.78 0)
+		(at 77.47 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37877,7 +37688,7 @@
 		(dnp no)
 		(uuid "7afa6b60-25db-47d7-a48b-a3e81295e8d4")
 		(property "Reference" "TP5"
-			(at 84.074 138.684 0)
+			(at 77.724 138.684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37888,7 +37699,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 84.582 139.7 0)
+			(at 78.232 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37900,7 +37711,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
-			(at 88.9 144.78 0)
+			(at 82.55 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37911,7 +37722,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 144.78 0)
+			(at 82.55 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37922,7 +37733,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 83.82 144.78 0)
+			(at 77.47 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37946,7 +37757,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 701.04 212.09 90)
+		(at 694.69 212.09 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37956,7 +37767,7 @@
 		(dnp no)
 		(uuid "7bd25bac-fb9a-4a25-af28-31dfce4d61f1")
 		(property "Reference" "C93"
-			(at 704.342 210.82 90)
+			(at 697.992 210.82 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37966,7 +37777,7 @@
 			)
 		)
 		(property "Value" "47pF"
-			(at 704.85 213.614 90)
+			(at 698.5 213.614 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37976,7 +37787,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 704.85 211.1248 0)
+			(at 698.5 211.1248 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37987,7 +37798,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 701.04 212.09 0)
+			(at 694.69 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37998,7 +37809,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 701.04 212.09 0)
+			(at 694.69 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38194,7 +38005,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7e08e406-b9b0-4070-81e4-234d9030b112")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR018"
 			(at 81.28 382.27 0)
 			(hide yes)
 			(show_name no)
@@ -38254,7 +38065,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR017")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -38547,7 +38358,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8063e69d-7a79-4a4d-8542-f29d7176b5a8")
-		(property "Reference" "R32"
+		(property "Reference" "R30"
 			(at 626.364 339.344 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38609,7 +38420,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R32")
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -38626,7 +38437,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "810335c6-bb75-4cd7-9535-8190f94ff0db")
-		(property "Reference" "C15"
+		(property "Reference" "C14"
 			(at 120.142 279.654 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38690,7 +38501,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C15")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -38708,7 +38519,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "81917ec6-3511-427a-b4ac-774b7ad7f9dc")
-		(property "Reference" "R47"
+		(property "Reference" "R46"
 			(at 717.55 427.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38772,7 +38583,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R47")
+					(reference "R46")
 					(unit 1)
 				)
 			)
@@ -38790,7 +38601,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "82dbaa14-f69a-44f1-8f06-b2feff704d12")
-		(property "Reference" "#PWR0102"
+		(property "Reference" "#PWR0101"
 			(at 631.19 439.42 0)
 			(hide yes)
 			(show_name no)
@@ -38850,7 +38661,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR0102")
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
@@ -39010,7 +38821,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "85d8ab43-2696-4001-8002-1bd1bd44070e")
-		(property "Reference" "C24"
+		(property "Reference" "C23"
 			(at 140.208 187.198 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39074,7 +38885,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C24")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -39170,7 +38981,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "873113e5-9631-49a6-91d7-a4167c68dd0c")
-		(property "Reference" "#PWR0117"
+		(property "Reference" "#PWR0115"
 			(at 665.48 274.32 0)
 			(hide yes)
 			(show_name no)
@@ -39230,7 +39041,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR0117")
+					(reference "#PWR0115")
 					(unit 1)
 				)
 			)
@@ -39324,7 +39135,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8a002e19-e510-42ef-b3a8-8f74faf31e2a")
-		(property "Reference" "C61"
+		(property "Reference" "C60"
 			(at 491.998 164.338 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39388,7 +39199,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C61")
+					(reference "C60")
 					(unit 1)
 				)
 			)
@@ -39405,7 +39216,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8ac8e38e-c6e1-4403-af5a-29b9db2ab1e8")
-		(property "Reference" "C63"
+		(property "Reference" "C62"
 			(at 510.286 203.454 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39469,7 +39280,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C63")
+					(reference "C62")
 					(unit 1)
 				)
 			)
@@ -39486,7 +39297,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8b809aaa-d51f-4087-9004-bd11a571f048")
-		(property "Reference" "C82"
+		(property "Reference" "C79"
 			(at 650.494 399.034 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39550,7 +39361,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C82")
+					(reference "C79")
 					(unit 1)
 				)
 			)
@@ -39650,7 +39461,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8d830879-21f4-47ff-8822-c0a24ea12a2c")
-		(property "Reference" "C43"
+		(property "Reference" "C42"
 			(at 288.29 366.522 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39714,7 +39525,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C43")
+					(reference "C42")
 					(unit 1)
 				)
 			)
@@ -39731,7 +39542,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8d86024c-dddf-42fd-8ea0-c9ab9cf98844")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR034"
 			(at 144.78 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -39791,7 +39602,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR035")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -39808,7 +39619,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8edf8241-5e44-41c0-9a71-56fc51c49c1e")
-		(property "Reference" "R44"
+		(property "Reference" "R43"
 			(at 707.39 113.538 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39872,7 +39683,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R44")
+					(reference "R43")
 					(unit 1)
 				)
 			)
@@ -39889,7 +39700,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8f330e45-1e38-48fa-9e1e-5145452cbcc4")
-		(property "Reference" "C29"
+		(property "Reference" "C28"
 			(at 157.988 204.978 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39953,7 +39764,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C29")
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -40445,7 +40256,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "943fe953-6770-49ac-9a97-114706909caa")
-		(property "Reference" "C47"
+		(property "Reference" "C46"
 			(at 304.292 374.142 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40509,7 +40320,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C47")
+					(reference "C46")
 					(unit 1)
 				)
 			)
@@ -40526,7 +40337,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9456f7a1-becb-4f15-8ab5-8d8520a2a265")
-		(property "Reference" "#PWR076"
+		(property "Reference" "#PWR075"
 			(at 478.79 349.25 0)
 			(hide yes)
 			(show_name no)
@@ -40586,7 +40397,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR076")
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -40604,7 +40415,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "94d30b9f-956e-4c19-b42c-c99c42085351")
-		(property "Reference" "#PWR080"
+		(property "Reference" "#PWR079"
 			(at 547.37 355.6 0)
 			(hide yes)
 			(show_name no)
@@ -40664,7 +40475,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR080")
+					(reference "#PWR079")
 					(unit 1)
 				)
 			)
@@ -40681,7 +40492,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "957373c3-3a79-4d2c-aeab-497ade89ee19")
-		(property "Reference" "R50"
+		(property "Reference" "R49"
 			(at 721.868 261.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40745,7 +40556,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R50")
+					(reference "R49")
 					(unit 1)
 				)
 			)
@@ -40832,6 +40643,83 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 571.5 294.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9610e0e8-23ff-4a1c-90b8-36503cd32350")
+		(property "Reference" "#PWR086"
+			(at 571.5 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 571.5 298.704 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 571.5 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 571.5 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 571.5 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "baac18eb-bc36-4cd4-bc85-22cf0eecff5f")
+		)
+		(instances
+			(project "Project MAXFPGA"
+				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
+					(reference "#PWR086")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 91.44 370.84 0)
 		(unit 1)
 		(body_style 1)
@@ -40841,7 +40729,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "96476b83-44fe-4e5e-b16d-d9fdd850c782")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR019"
 			(at 91.44 377.19 0)
 			(hide yes)
 			(show_name no)
@@ -40901,7 +40789,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR020")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -40918,7 +40806,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9690cd4b-b117-4a8b-b818-75efaf990ed8")
-		(property "Reference" "#PWR099"
+		(property "Reference" "#PWR098"
 			(at 618.49 306.07 0)
 			(hide yes)
 			(show_name no)
@@ -40978,7 +40866,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR099")
+					(reference "#PWR098")
 					(unit 1)
 				)
 			)
@@ -40995,7 +40883,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "96fbdf10-7e61-4950-b8a5-d4620575a859")
-		(property "Reference" "#PWR053"
+		(property "Reference" "#PWR052"
 			(at 294.64 377.19 0)
 			(hide yes)
 			(show_name no)
@@ -41055,7 +40943,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR053")
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -41154,7 +41042,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "98cd822d-1137-466c-b782-64d82831d5dd")
-		(property "Reference" "C28"
+		(property "Reference" "C27"
 			(at 153.67 280.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41218,7 +41106,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C28")
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -41235,7 +41123,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9a12603c-c407-4931-b0fd-5329ca88cca6")
-		(property "Reference" "C102"
+		(property "Reference" "C103"
 			(at 766.318 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41299,7 +41187,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C102")
+					(reference "C103")
 					(unit 1)
 				)
 			)
@@ -41316,7 +41204,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9aa3347f-447d-4713-930f-c160d6aa4f24")
-		(property "Reference" "R49"
+		(property "Reference" "R48"
 			(at 721.614 213.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41380,7 +41268,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R49")
+					(reference "R48")
 					(unit 1)
 				)
 			)
@@ -41397,7 +41285,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9aaf3170-a26f-4502-bf99-c0d916e54fcd")
-		(property "Reference" "#PWR060"
+		(property "Reference" "#PWR059"
 			(at 322.58 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -41457,7 +41345,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR060")
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -41636,7 +41524,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9c973ba3-0ba1-4142-ad1e-a4bf154d67ba")
-		(property "Reference" "C107"
+		(property "Reference" "C108"
 			(at 788.924 95.758 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41700,7 +41588,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C107")
+					(reference "C108")
 					(unit 1)
 				)
 			)
@@ -41718,7 +41606,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9d51743b-a9ff-47b0-b94f-a542fbc3f166")
-		(property "Reference" "U13"
+		(property "Reference" "U14"
 			(at 706.12 429.26 90)
 			(hide yes)
 			(show_name no)
@@ -41793,7 +41681,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "U13")
+					(reference "U14")
 					(unit 1)
 				)
 			)
@@ -41810,7 +41698,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9d8639e2-7d26-40c7-a414-5ca167daf584")
-		(property "Reference" "#PWR085"
+		(property "Reference" "#PWR084"
 			(at 563.88 270.51 0)
 			(hide yes)
 			(show_name no)
@@ -41870,7 +41758,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR085")
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -41887,7 +41775,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9e3de97f-ee20-4991-b011-1f463913ea4a")
-		(property "Reference" "C46"
+		(property "Reference" "C45"
 			(at 306.578 326.644 0)
 			(hide yes)
 			(show_name no)
@@ -41953,7 +41841,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C46")
+					(reference "C45")
 					(unit 1)
 				)
 			)
@@ -42049,7 +41937,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9faa4bbe-6692-4ba7-b5b9-0a704f30a15c")
-		(property "Reference" "#PWR0125"
+		(property "Reference" "#PWR0123"
 			(at 711.2 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -42109,7 +41997,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR0125")
+					(reference "#PWR0123")
 					(unit 1)
 				)
 			)
@@ -42203,7 +42091,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a1e7f573-5259-4dde-b6e0-68698f9e75dd")
-		(property "Reference" "#PWR0108"
+		(property "Reference" "#PWR0107"
 			(at 645.16 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -42263,7 +42151,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR0108")
+					(reference "#PWR0107")
 					(unit 1)
 				)
 			)
@@ -42359,7 +42247,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a32724c6-cac9-4e7e-8608-c684f1e7c1f2")
-		(property "Reference" "#PWR089"
+		(property "Reference" "#PWR088"
 			(at 577.85 355.6 0)
 			(hide yes)
 			(show_name no)
@@ -42419,7 +42307,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR089")
+					(reference "#PWR088")
 					(unit 1)
 				)
 			)
@@ -42518,7 +42406,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 72.39 152.4 0)
+		(at 73.66 152.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -42528,7 +42416,7 @@
 		(dnp no)
 		(uuid "a57fd7c7-7352-4ca9-a77f-fc7289ee0cbd")
 		(property "Reference" "#PWR013"
-			(at 72.39 158.75 0)
+			(at 73.66 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42539,7 +42427,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 72.39 156.464 0)
+			(at 73.66 156.464 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42549,7 +42437,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 72.39 152.4 0)
+			(at 73.66 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42560,7 +42448,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 152.4 0)
+			(at 73.66 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42571,7 +42459,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 72.39 152.4 0)
+			(at 73.66 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42683,7 +42571,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a6f48bda-f53b-4597-956b-bfc9306d8f41")
-		(property "Reference" "C21"
+		(property "Reference" "C20"
 			(at 142.748 204.978 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42747,7 +42635,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C21")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -42764,7 +42652,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a81d1df3-76ab-4eec-832d-2b57845a3507")
-		(property "Reference" "C36"
+		(property "Reference" "C35"
 			(at 180.848 204.978 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42828,7 +42716,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C36")
+					(reference "C35")
 					(unit 1)
 				)
 			)
@@ -42845,7 +42733,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a936289c-1fb0-485d-8eee-6121fab81afd")
-		(property "Reference" "C99"
+		(property "Reference" "C100"
 			(at 751.078 105.664 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42909,7 +42797,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C99")
+					(reference "C100")
 					(unit 1)
 				)
 			)
@@ -42917,7 +42805,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 86.36 152.4 0)
+		(at 81.28 152.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -42926,8 +42814,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a9ef9558-c5e3-4512-ab40-8d5b708ed81c")
-		(property "Reference" "#PWR019"
-			(at 86.36 158.75 0)
+		(property "Reference" "#PWR017"
+			(at 81.28 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42938,7 +42826,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 86.36 156.464 0)
+			(at 81.28 156.464 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42948,7 +42836,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 86.36 152.4 0)
+			(at 81.28 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42959,7 +42847,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 152.4 0)
+			(at 81.28 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42970,7 +42858,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 86.36 152.4 0)
+			(at 81.28 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42986,7 +42874,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR019")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -43003,7 +42891,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aa42ba55-4b57-4865-8672-3785784efaa4")
-		(property "Reference" "#PWR093"
+		(property "Reference" "#PWR092"
 			(at 586.74 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -43063,7 +42951,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR093")
+					(reference "#PWR092")
 					(unit 1)
 				)
 			)
@@ -43232,6 +43120,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 571.5 290.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ac3caaf7-1674-44cb-ad27-575ad8438802")
+		(property "Reference" "C64"
+			(at 563.626 289.814 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "15pF"
+			(at 563.626 292.354 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 572.4652 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 571.5 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 571.5 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2f8072d6-eba2-4a49-adac-3562b067e2d1")
+		)
+		(pin "1"
+			(uuid "1a5ee251-9a90-4ed2-8e5d-42553400eadc")
+		)
+		(instances
+			(project "Project MAXFPGA"
+				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
+					(reference "C64")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 298.45 322.58 0)
 		(unit 1)
@@ -43242,7 +43211,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ac538f72-a6f1-4af3-bc0a-e182969b6f90")
-		(property "Reference" "#PWR055"
+		(property "Reference" "#PWR054"
 			(at 298.45 328.93 0)
 			(hide yes)
 			(show_name no)
@@ -43302,7 +43271,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR055")
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -43310,7 +43279,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 553.72 285.75 0)
+		(at 554.99 284.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -43319,8 +43288,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "accf2f34-7d4f-4f8a-88d8-74429b8aa1b2")
-		(property "Reference" "#PWR082"
-			(at 553.72 292.1 0)
+		(property "Reference" "#PWR081"
+			(at 554.99 290.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43331,7 +43300,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 556.514 288.798 0)
+			(at 554.99 288.544 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -43341,7 +43310,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 553.72 285.75 0)
+			(at 554.99 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43352,7 +43321,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 553.72 285.75 0)
+			(at 554.99 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43363,7 +43332,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 553.72 285.75 0)
+			(at 554.99 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43379,7 +43348,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR082")
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -43396,7 +43365,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aef542dc-8883-4bfb-875f-41e4c606e2df")
-		(property "Reference" "#PWR0112"
+		(property "Reference" "#PWR0108"
 			(at 647.7 410.21 0)
 			(hide yes)
 			(show_name no)
@@ -43456,7 +43425,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR0112")
+					(reference "#PWR0108")
 					(unit 1)
 				)
 			)
@@ -43473,7 +43442,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "af8c0e92-0fd5-4059-9391-433639bef515")
-		(property "Reference" "C52"
+		(property "Reference" "C51"
 			(at 464.312 327.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43537,7 +43506,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C52")
+					(reference "C51")
 					(unit 1)
 				)
 			)
@@ -43641,7 +43610,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b101af8a-3d27-4912-a738-8a7983efec2f")
-		(property "Reference" "C22"
+		(property "Reference" "C21"
 			(at 141.732 324.358 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43705,7 +43674,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C22")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -43722,7 +43691,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b1b51206-f09d-4a8e-9b2d-3dccdda8bdd5")
-		(property "Reference" "C59"
+		(property "Reference" "C58"
 			(at 482.092 323.342 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43786,7 +43755,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C59")
+					(reference "C58")
 					(unit 1)
 				)
 			)
@@ -43803,7 +43772,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b1c3ffd4-872c-4ccb-8e39-797ce2f61acf")
-		(property "Reference" "#PWR092"
+		(property "Reference" "#PWR091"
 			(at 586.74 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -43863,7 +43832,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR092")
+					(reference "#PWR091")
 					(unit 1)
 				)
 			)
@@ -43960,7 +43929,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b3528336-50ca-443e-86e2-a309f474c0a4")
-		(property "Reference" "TP24"
+		(property "Reference" "TP23"
 			(at 704.088 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44022,7 +43991,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "TP24")
+					(reference "TP23")
 					(unit 1)
 				)
 			)
@@ -44118,7 +44087,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b43ea71e-783d-479e-a386-114194d19f98")
-		(property "Reference" "R45"
+		(property "Reference" "R44"
 			(at 710.438 396.494 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44180,7 +44149,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R45")
+					(reference "R44")
 					(unit 1)
 				)
 			)
@@ -44511,7 +44480,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b7e7d11b-c58c-480a-b4aa-25db7191da7c")
-		(property "Reference" "#PWR078"
+		(property "Reference" "#PWR077"
 			(at 491.49 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -44571,7 +44540,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR078")
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)
@@ -44588,7 +44557,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b86c66f5-a47c-444f-b431-d384e08c4fa6")
-		(property "Reference" "C108"
+		(property "Reference" "C109"
 			(at 796.798 92.964 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44652,7 +44621,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C108")
+					(reference "C109")
 					(unit 1)
 				)
 			)
@@ -44669,7 +44638,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b8c5e260-615e-4c30-8df5-7d65b8e3ca0b")
-		(property "Reference" "#PWR0114"
+		(property "Reference" "#PWR0112"
 			(at 659.13 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -44729,7 +44698,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR0114")
+					(reference "#PWR0112")
 					(unit 1)
 				)
 			)
@@ -44746,7 +44715,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b99877a1-1ecb-4710-a13d-f8f45afa65da")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR045"
 			(at 175.26 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -44806,7 +44775,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR046")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -44980,7 +44949,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "baafc7f5-517f-46de-8254-e2933e09bd19")
-		(property "Reference" "C45"
+		(property "Reference" "C44"
 			(at 293.878 316.484 0)
 			(hide yes)
 			(show_name no)
@@ -45046,7 +45015,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C45")
+					(reference "C44")
 					(unit 1)
 				)
 			)
@@ -45063,7 +45032,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bbdd0cc2-c34a-4afc-8227-beefcdba0418")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR027"
 			(at 132.08 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -45123,7 +45092,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR028")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -45221,7 +45190,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bbfaf3bc-82a8-4a0a-aa54-c5ba71fa0945")
-		(property "Reference" "#PWR0106"
+		(property "Reference" "#PWR0105"
 			(at 640.08 436.88 0)
 			(hide yes)
 			(show_name no)
@@ -45281,7 +45250,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR0106")
+					(reference "#PWR0105")
 					(unit 1)
 				)
 			)
@@ -46197,7 +46166,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "be197df5-afe7-441d-a3bb-62b3f88534fe")
-		(property "Reference" "C41"
+		(property "Reference" "C40"
 			(at 275.59 361.442 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46261,7 +46230,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C41")
+					(reference "C40")
 					(unit 1)
 				)
 			)
@@ -46520,7 +46489,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c01a4ec8-a98d-4b6d-b7fe-21a01a503ab8")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR041"
 			(at 154.94 336.55 0)
 			(hide yes)
 			(show_name no)
@@ -46580,7 +46549,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR042")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -46597,7 +46566,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c09784d5-3fde-4552-beff-358c929ca991")
-		(property "Reference" "C31"
+		(property "Reference" "C30"
 			(at 154.178 184.658 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46661,7 +46630,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C31")
+					(reference "C30")
 					(unit 1)
 				)
 			)
@@ -46755,7 +46724,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c1b57936-e2d1-4e67-aaa0-29570f24cd0a")
-		(property "Reference" "C96"
+		(property "Reference" "C97"
 			(at 730.25 227.076 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46817,7 +46786,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C96")
+					(reference "C97")
 					(unit 1)
 				)
 			)
@@ -46913,7 +46882,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c2835ebd-575b-4627-92e1-1ab7a0c43121")
-		(property "Reference" "#PWR0107"
+		(property "Reference" "#PWR0106"
 			(at 641.35 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -46973,7 +46942,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR0107")
+					(reference "#PWR0106")
 					(unit 1)
 				)
 			)
@@ -47067,7 +47036,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c32f3588-ef62-4686-be1a-cd71f6cf7af8")
-		(property "Reference" "#PWR079"
+		(property "Reference" "#PWR078"
 			(at 504.19 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -47127,7 +47096,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR079")
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
@@ -47223,7 +47192,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c58de93b-f27f-4f5d-9004-0bc36cc6d6e7")
-		(property "Reference" "C60"
+		(property "Reference" "C59"
 			(at 481.838 338.074 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47287,7 +47256,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C60")
+					(reference "C59")
 					(unit 1)
 				)
 			)
@@ -47386,7 +47355,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 86.36 144.78 0)
+		(at 81.28 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -47395,8 +47364,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c6242766-d0fa-454b-9050-2818cf14e1ad")
-		(property "Reference" "#PWR018"
-			(at 86.36 148.59 0)
+		(property "Reference" "#PWR016"
+			(at 81.28 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47407,7 +47376,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 90.424 143.51 0)
+			(at 85.344 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -47417,7 +47386,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 86.36 144.78 0)
+			(at 81.28 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47428,7 +47397,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 144.78 0)
+			(at 81.28 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47439,7 +47408,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 86.36 144.78 0)
+			(at 81.28 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47455,7 +47424,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR018")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -47473,7 +47442,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c6d2ada3-2e79-4a64-9239-4f527f6bd1b3")
-		(property "Reference" "U14"
+		(property "Reference" "U15"
 			(at 718.82 223.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47547,7 +47516,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "U14")
+					(reference "U15")
 					(unit 1)
 				)
 			)
@@ -47564,7 +47533,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c7ce9815-25ff-4092-9c61-b775673a1740")
-		(property "Reference" "#PWR0104"
+		(property "Reference" "#PWR0103"
 			(at 635 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -47625,7 +47594,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR0104")
+					(reference "#PWR0103")
 					(unit 1)
 				)
 			)
@@ -47881,7 +47850,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c9054764-e7b1-4f74-9960-537ee658d929")
-		(property "Reference" "#PWR070"
+		(property "Reference" "#PWR069"
 			(at 476.25 353.06 0)
 			(hide yes)
 			(show_name no)
@@ -47942,7 +47911,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR070")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -48040,7 +48009,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c9e9b470-98de-4ecf-be25-20b005bcbb35")
-		(property "Reference" "#PWR075"
+		(property "Reference" "#PWR074"
 			(at 478.79 334.01 0)
 			(hide yes)
 			(show_name no)
@@ -48100,7 +48069,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR075")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -48117,7 +48086,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ca45dc19-6c2a-406c-8907-5097e372f9c6")
-		(property "Reference" "R26"
+		(property "Reference" "R25"
 			(at 604.012 449.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48179,7 +48148,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R26")
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -48276,7 +48245,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ce7b3edb-4fba-487b-966d-79eb7537a8a7")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR025"
 			(at 124.46 292.1 0)
 			(hide yes)
 			(show_name no)
@@ -48336,7 +48305,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR026")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -48353,7 +48322,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cee3eae6-46ff-49ca-8869-95319fd4b0ea")
-		(property "Reference" "R51"
+		(property "Reference" "R50"
 			(at 731.52 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48417,7 +48386,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R51")
+					(reference "R50")
 					(unit 1)
 				)
 			)
@@ -48434,7 +48403,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d12c4718-d5bf-4361-81a2-37083dcf5f91")
-		(property "Reference" "#PWR058"
+		(property "Reference" "#PWR057"
 			(at 316.23 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -48494,7 +48463,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR058")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -48592,7 +48561,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d4b0ab64-2995-4ff7-aa7e-e7cec12eccca")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR030"
 			(at 137.16 336.55 0)
 			(hide yes)
 			(show_name no)
@@ -48652,7 +48621,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR031")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -48669,7 +48638,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d503de58-c080-47ce-bc88-bea9a1158191")
-		(property "Reference" "C38"
+		(property "Reference" "C37"
 			(at 196.088 204.978 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48733,7 +48702,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C38")
+					(reference "C37")
 					(unit 1)
 				)
 			)
@@ -48905,7 +48874,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 671.83 233.68 0)
+		(at 690.88 233.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -48914,8 +48883,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d923f46a-2892-46fc-9350-422fa52d8b11")
-		(property "Reference" "#PWR0118"
-			(at 671.83 240.03 0)
+		(property "Reference" "#PWR0120"
+			(at 690.88 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48926,7 +48895,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 675.132 235.458 0)
+			(at 694.182 235.458 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -48936,7 +48905,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 671.83 233.68 0)
+			(at 690.88 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48947,7 +48916,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 671.83 233.68 0)
+			(at 690.88 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48958,7 +48927,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 671.83 233.68 0)
+			(at 690.88 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48974,7 +48943,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR0118")
+					(reference "#PWR0120")
 					(unit 1)
 				)
 			)
@@ -49081,7 +49050,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "db9d8287-6201-4302-b88b-0bac8e272771")
-		(property "Reference" "#PWR067"
+		(property "Reference" "#PWR066"
 			(at 461.01 402.59 0)
 			(hide yes)
 			(show_name no)
@@ -49141,7 +49110,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR067")
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -49158,7 +49127,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dce07348-a7dd-4647-9558-d08f503c8eb1")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR029"
 			(at 137.16 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -49218,7 +49187,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR030")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -49312,7 +49281,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "de6d645e-4ea7-4a2a-8bc6-30b68a994c9f")
-		(property "Reference" "C54"
+		(property "Reference" "C53"
 			(at 470.408 122.428 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49376,7 +49345,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C54")
+					(reference "C53")
 					(unit 1)
 				)
 			)
@@ -49393,7 +49362,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "df53fe1f-5845-437b-af65-81e3b34607b3")
-		(property "Reference" "#PWR091"
+		(property "Reference" "#PWR090"
 			(at 580.39 355.6 0)
 			(hide yes)
 			(show_name no)
@@ -49453,7 +49422,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR091")
+					(reference "#PWR090")
 					(unit 1)
 				)
 			)
@@ -49470,7 +49439,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "df8e2388-7d84-4f66-895b-cc64d98b024d")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR064"
 			(at 454.66 402.59 0)
 			(hide yes)
 			(show_name no)
@@ -49530,7 +49499,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR065")
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -49547,7 +49516,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e0a44a14-0679-4a2e-9fe9-8cfaae38c33e")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR023"
 			(at 120.65 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -49607,7 +49576,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR024")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -49624,7 +49593,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e0d3eac9-e2c2-494d-9415-c17a45003f87")
-		(property "Reference" "C16"
+		(property "Reference" "C15"
 			(at 122.682 243.078 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49686,7 +49655,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C16")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -49703,7 +49672,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e1010632-c27e-4887-a182-89c61569b544")
-		(property "Reference" "C62"
+		(property "Reference" "C61"
 			(at 494.284 208.788 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49767,7 +49736,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C62")
+					(reference "C61")
 					(unit 1)
 				)
 			)
@@ -49784,7 +49753,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e28b987f-6348-45bf-9433-7bc539f17810")
-		(property "Reference" "#PWR094"
+		(property "Reference" "#PWR093"
 			(at 594.36 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -49844,7 +49813,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR094")
+					(reference "#PWR093")
 					(unit 1)
 				)
 			)
@@ -49862,7 +49831,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e3d39556-ffdd-4d05-a874-a5c07ea6c628")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR020"
 			(at 106.68 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -49922,7 +49891,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR021")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -50252,7 +50221,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e5a152bf-7d99-4318-9bdf-b55888aedbf4")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR040"
 			(at 153.67 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -50312,7 +50281,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR041")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -50330,7 +50299,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e5d7e9a0-8654-4464-8b0c-f17ff009608d")
-		(property "Reference" "R48"
+		(property "Reference" "R47"
 			(at 717.55 435.356 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50394,7 +50363,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R48")
+					(reference "R47")
 					(unit 1)
 				)
 			)
@@ -50411,7 +50380,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e60a1585-6b45-429d-81cf-a8d86c03ab1c")
-		(property "Reference" "C50"
+		(property "Reference" "C49"
 			(at 453.644 150.114 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50475,7 +50444,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C50")
+					(reference "C49")
 					(unit 1)
 				)
 			)
@@ -50492,7 +50461,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e827d6a3-d79c-4ed9-bf5d-c808a41ddbdc")
-		(property "Reference" "C27"
+		(property "Reference" "C26"
 			(at 146.558 372.618 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50556,7 +50525,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C27")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -50654,7 +50623,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e912d453-0939-416f-9750-4122e7cc9adc")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR042"
 			(at 160.02 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -50714,7 +50683,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR043")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -50731,7 +50700,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e9f8737a-c95e-40f4-a878-75d196d124cf")
-		(property "Reference" "C56"
+		(property "Reference" "C55"
 			(at 474.218 175.768 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50795,7 +50764,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C56")
+					(reference "C55")
 					(unit 1)
 				)
 			)
@@ -50893,7 +50862,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eb77b15a-a188-4db3-99ef-397a79cab867")
-		(property "Reference" "C30"
+		(property "Reference" "C29"
 			(at 152.908 372.618 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50957,7 +50926,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C30")
+					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -50974,7 +50943,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ebe43f15-170a-4ac5-9f81-0ebf26372d16")
-		(property "Reference" "C100"
+		(property "Reference" "C101"
 			(at 752.348 123.698 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51038,7 +51007,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C100")
+					(reference "C101")
 					(unit 1)
 				)
 			)
@@ -51215,7 +51184,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f117f462-b576-470b-a686-fa773792706f")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR048"
 			(at 257.81 356.87 0)
 			(hide yes)
 			(show_name no)
@@ -51275,7 +51244,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR049")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -51283,7 +51252,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 662.94 236.22 0)
+		(at 681.99 236.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -51292,8 +51261,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f12d66cb-689e-47fb-8974-e975e2393cb2")
-		(property "Reference" "#PWR0115"
-			(at 662.94 242.57 0)
+		(property "Reference" "#PWR0118"
+			(at 681.99 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51304,7 +51273,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 666.242 237.998 0)
+			(at 685.292 237.998 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51314,7 +51283,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 662.94 236.22 0)
+			(at 681.99 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51325,7 +51294,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 662.94 236.22 0)
+			(at 681.99 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51336,7 +51305,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 662.94 236.22 0)
+			(at 681.99 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51352,7 +51321,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR0115")
+					(reference "#PWR0118")
 					(unit 1)
 				)
 			)
@@ -51448,7 +51417,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f157f574-eab3-46c6-8199-5f7a7ed9a52b")
-		(property "Reference" "#PWR061"
+		(property "Reference" "#PWR060"
 			(at 444.5 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -51508,7 +51477,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR061")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -51681,7 +51650,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f32206fb-91e2-4fe0-a4cf-2383f5a93561")
-		(property "Reference" "R24"
+		(property "Reference" "R23"
 			(at 572.516 358.648 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51745,7 +51714,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R24")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -51923,7 +51892,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f4673654-7c0f-4b7c-b63a-0e098efe3381")
-		(property "Reference" "#PWR0100"
+		(property "Reference" "#PWR099"
 			(at 618.49 360.68 0)
 			(hide yes)
 			(show_name no)
@@ -51983,7 +51952,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR0100")
+					(reference "#PWR099")
 					(unit 1)
 				)
 			)
@@ -52000,7 +51969,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f4ab8554-f834-4080-b975-98df15dc62a4")
-		(property "Reference" "R41"
+		(property "Reference" "R40"
 			(at 683.514 209.55 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52062,7 +52031,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R41")
+					(reference "R40")
 					(unit 1)
 				)
 			)
@@ -52079,7 +52048,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f4ff7d97-71fd-413d-9f45-f8d0169e9640")
-		(property "Reference" "R55"
+		(property "Reference" "R54"
 			(at 757.174 119.634 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52141,7 +52110,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R55")
+					(reference "R54")
 					(unit 1)
 				)
 			)
@@ -52239,7 +52208,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f62d544a-92bc-4192-a463-d6b638372c87")
-		(property "Reference" "C40"
+		(property "Reference" "C39"
 			(at 264.668 354.584 0)
 			(hide yes)
 			(show_name no)
@@ -52305,7 +52274,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C40")
+					(reference "C39")
 					(unit 1)
 				)
 			)
@@ -52403,7 +52372,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f78ce4c1-37dc-44f6-b1dd-3cdb13cbb0a5")
-		(property "Reference" "#PWR0105"
+		(property "Reference" "#PWR0104"
 			(at 636.27 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -52463,7 +52432,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR0105")
+					(reference "#PWR0104")
 					(unit 1)
 				)
 			)
@@ -52481,7 +52450,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f83203b9-f470-4cdc-a992-c09be0037e46")
-		(property "Reference" "#PWR081"
+		(property "Reference" "#PWR080"
 			(at 552.45 355.6 0)
 			(hide yes)
 			(show_name no)
@@ -52541,7 +52510,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "#PWR081")
+					(reference "#PWR080")
 					(unit 1)
 				)
 			)
@@ -52558,7 +52527,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f858c054-40d7-4582-a5fd-9423d23fba7b")
-		(property "Reference" "R54"
+		(property "Reference" "R53"
 			(at 729.996 216.154 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52620,7 +52589,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R54")
+					(reference "R53")
 					(unit 1)
 				)
 			)
@@ -52637,7 +52606,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f9404240-3e1f-4922-84cd-0b5b9be10731")
-		(property "Reference" "R36"
+		(property "Reference" "R34"
 			(at 652.018 392.938 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52699,7 +52668,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "R36")
+					(reference "R34")
 					(unit 1)
 				)
 			)
@@ -52798,7 +52767,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f9f88937-610a-4591-9b86-5713e4622ae8")
-		(property "Reference" "C23"
+		(property "Reference" "C22"
 			(at 142.24 280.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52862,7 +52831,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C23")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -52880,7 +52849,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fa79808f-ceec-49fb-bc30-d4c7bc8355c5")
-		(property "Reference" "C32"
+		(property "Reference" "C31"
 			(at 158.75 325.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52944,7 +52913,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C32")
+					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -52961,7 +52930,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fbc3c277-f440-4873-8777-828649f1b01b")
-		(property "Reference" "C25"
+		(property "Reference" "C24"
 			(at 150.368 204.978 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53025,7 +52994,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C25")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -53121,7 +53090,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fe2bec05-ef0d-47e5-bbe4-ee2f31fb34ec")
-		(property "Reference" "C106"
+		(property "Reference" "C107"
 			(at 781.304 98.298 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53185,7 +53154,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C106")
+					(reference "C107")
 					(unit 1)
 				)
 			)
@@ -53202,7 +53171,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ff58dccc-4271-49d6-98ea-2d6a9ab78536")
-		(property "Reference" "C51"
+		(property "Reference" "C50"
 			(at 453.898 241.808 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53266,7 +53235,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C51")
+					(reference "C50")
 					(unit 1)
 				)
 			)
@@ -53274,7 +53243,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 654.05 236.22 90)
+		(at 673.1 236.22 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -53283,8 +53252,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ffad386c-f525-4ebd-a14b-2796055acb7b")
-		(property "Reference" "C81"
-			(at 657.352 235.204 90)
+		(property "Reference" "C88"
+			(at 676.402 235.204 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -53294,7 +53263,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 658.368 237.49 90)
+			(at 677.418 237.49 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -53304,7 +53273,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 657.86 235.2548 0)
+			(at 676.91 235.2548 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53315,7 +53284,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 654.05 236.22 0)
+			(at 673.1 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53326,7 +53295,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 654.05 236.22 0)
+			(at 673.1 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53345,7 +53314,7 @@
 		(instances
 			(project "Project MAXFPGA"
 				(path "/2cfc33ea-378e-443c-a6c7-c981a19ad82e"
-					(reference "C81")
+					(reference "C88")
 					(unit 1)
 				)
 			)

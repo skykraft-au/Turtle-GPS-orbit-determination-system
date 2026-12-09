@@ -56,9 +56,8 @@ if {$::dispatch::connected} {
 }
 
 OPTRACE "synth_1" START { ROLLUP_AUTO }
-set_param tcl.statsThreshold 360
 set_param chipscope.maxJobs 4
-set_msg_config -id {Common 17-41} -limit 10000000
+set_param xicom.use_bs_reader 1
 OPTRACE "Creating in-memory project" START { }
 create_project -in_memory -part xc7s15ftgb196-1
 
@@ -88,17 +87,23 @@ read_verilog -library xil_defaultlib {
   C:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/new/SPI_Clock.v
   C:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/new/GPS_Top.v
 }
-read_ip -quiet c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/fifo_gps_data/fifo_gps_data.xci
+read_ip -quiet C:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/fifo_gps_data/fifo_gps_data.xci
 set_property used_in_implementation false [get_files -all c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.gen/sources_1/ip/fifo_gps_data/fifo_gps_data.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.gen/sources_1/ip/fifo_gps_data/fifo_gps_data_clocks.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.gen/sources_1/ip/fifo_gps_data/fifo_gps_data_ooc.xdc]
 
-read_ip -quiet c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/FIR_Filter/FIR_Filter.xci
-set_property used_in_implementation false [get_files -all c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.gen/sources_1/ip/FIR_Filter/constraints/fir_compiler_v7_2.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.gen/sources_1/ip/FIR_Filter/FIR_Filter_ooc.xdc]
-
-read_ip -quiet c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/DDS_Gen/DDS_Gen.xci
+read_ip -quiet C:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/DDS_Gen/DDS_Gen.xci
 set_property used_in_implementation false [get_files -all c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.gen/sources_1/ip/DDS_Gen/DDS_Gen_ooc.xdc]
+
+read_ip -quiet c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/FIR_Cleanup_filter/FIR_Cleanup_filter.xci
+set_property used_in_implementation false [get_files -all c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.gen/sources_1/ip/FIR_Cleanup_filter/constraints/fir_compiler_v7_2.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.gen/sources_1/ip/FIR_Cleanup_filter/FIR_Cleanup_filter_ooc.xdc]
+
+read_ip -quiet c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/CIC_Filter_IData/CIC_Filter_IData.xci
+set_property used_in_implementation false [get_files -all c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.gen/sources_1/ip/CIC_Filter_IData/CIC_Filter_IData_ooc.xdc]
+
+read_ip -quiet c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/CIC_Filter_QData/CIC_Filter_QData.xci
+set_property used_in_implementation false [get_files -all c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.gen/sources_1/ip/CIC_Filter_QData/CIC_Filter_QData_ooc.xdc]
 
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being

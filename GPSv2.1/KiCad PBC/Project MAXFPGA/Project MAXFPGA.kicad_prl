@@ -49,7 +49,7 @@
       "conflict_shadows",
       "shapes"
     ],
-    "visible_layers": "ffffffff_ffffffff_ffffffff_ffffffaf",
+    "visible_layers": "ffffffff_ffffffff_aaaaaaaa_aaaaaaaf",
     "zone_display_mode": 0
   },
   "git": {
@@ -92,18 +92,18 @@
       11
     ],
     "col_widths": [
-      455,
-      419,
-      275,
-      194,
-      275,
-      275,
-      275,
-      204,
-      275,
-      275,
-      275,
-      275
+      291,
+      268,
+      176,
+      124,
+      176,
+      176,
+      176,
+      130,
+      176,
+      176,
+      176,
+      176
     ],
     "custom_group_rules": [],
     "expanded_rows": [],

@@ -98,7 +98,7 @@ module GPS_Control #(
 
                 random_number_request_reg   <= 0;
             end
-            else if (delay_counter < (269_999_999 + (100_000_000*random_number)))
+            else if (delay_counter < (269_999_999))// + (100_000_000*random_number)))
             begin
                 delay_counter               <= delay_counter + 1;
             end

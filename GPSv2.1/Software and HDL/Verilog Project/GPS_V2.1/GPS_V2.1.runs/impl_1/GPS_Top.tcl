@@ -97,7 +97,6 @@ proc step_failed { step } {
 OPTRACE "impl_1" END { }
 }
 
-set_msg_config -id {Common 17-41} -limit 10000000
 
 OPTRACE "impl_1" START { ROLLUP_1 }
 OPTRACE "Phase: Init Design" START { ROLLUP_AUTO }
@@ -105,8 +104,8 @@ start_step init_design
 set ACTIVE_STEP init_design
 set rc [catch {
   create_msg_db init_design.pb
-  set_param tcl.statsThreshold 360
   set_param chipscope.maxJobs 4
+  set_param xicom.use_bs_reader 1
   set_param runs.launchOptions { -jobs 14  }
 OPTRACE "create in-memory project" START { }
   create_project -in_memory -part xc7s15ftgb196-1
@@ -122,9 +121,11 @@ OPTRACE "set parameters" START { }
 OPTRACE "set parameters" END { }
 OPTRACE "add files" START { }
   add_files -quiet C:/Users/DinoColling/GPS_V2.1/GPS_V2.1.runs/synth_1/GPS_Top.dcp
-  read_ip -quiet c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/fifo_gps_data/fifo_gps_data.xci
-  read_ip -quiet c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/FIR_Filter/FIR_Filter.xci
-  read_ip -quiet c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/DDS_Gen/DDS_Gen.xci
+  read_ip -quiet C:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/fifo_gps_data/fifo_gps_data.xci
+  read_ip -quiet C:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/DDS_Gen/DDS_Gen.xci
+  read_ip -quiet c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/FIR_Cleanup_filter/FIR_Cleanup_filter.xci
+  read_ip -quiet c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/CIC_Filter_IData/CIC_Filter_IData.xci
+  read_ip -quiet c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/CIC_Filter_QData/CIC_Filter_QData.xci
 OPTRACE "read constraints: implementation" START { }
   read_xdc C:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/constrs_1/new/design.xdc
 OPTRACE "read constraints: implementation" END { }

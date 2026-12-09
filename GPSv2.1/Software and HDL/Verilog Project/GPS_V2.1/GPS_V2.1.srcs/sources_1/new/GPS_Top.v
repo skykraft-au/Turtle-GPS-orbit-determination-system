@@ -123,7 +123,8 @@ module GPS_Top(
         .LORA_CSN(LORA_CSN),
         .LORA_RESET(LORA_RESET),
         .tx_done(tx_done),
-        .reset(reset)
+        .reset(reset),
+        .DIO0(DIO0)
     );
     
     DATA_Handler #(

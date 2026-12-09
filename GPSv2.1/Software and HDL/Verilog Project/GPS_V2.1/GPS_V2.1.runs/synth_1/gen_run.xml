@@ -1,14 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="synth_1" LaunchPart="xc7s15ftgb196-1" LaunchTime="1794877049" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/GPS_Top.dcp">
+<GenRun Id="synth_1" LaunchPart="xc7s15ftgb196-1" LaunchTime="1796620545" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/GPS_Top.dcp">
   <File Type="PA-TCL" Name="GPS_Top.tcl"/>
-  <File Type="RDS-PROPCONSTRS" Name="GPS_Top_drc_synth.rpt"/>
   <File Type="REPORTS-TCL" Name="GPS_Top_reports.tcl"/>
   <File Type="RDS-RDS" Name="GPS_Top.vds"/>
   <File Type="RDS-UTIL" Name="GPS_Top_utilization_synth.rpt"/>
   <File Type="RDS-UTIL-PB" Name="GPS_Top_utilization_synth.pb"/>
   <File Type="RDS-DCP" Name="GPS_Top.dcp"/>
-  <File Type="VDS-TIMINGSUMMARY" Name="GPS_Top_timing_summary_synth.rpt"/>
-  <File Type="VDS-TIMING-PB" Name="GPS_Top_timing_summary_synth.pb"/>
   <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
     <Filter Type="Srcs"/>
     <File Path="$PSRCDIR/sources_1/new/ADC_Clock.v">
@@ -121,12 +118,12 @@
     </Config>
   </FileSet>
   <Strategy Version="1" Minor="2">
-    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2024">
-      <Desc>Vivado Synthesis Defaults</Desc>
-    </StratHandle>
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2024"/>
     <Step Id="synth_design"/>
   </Strategy>
   <BlockFileSet Type="BlockSrcs" Name="fifo_gps_data"/>
-  <BlockFileSet Type="BlockSrcs" Name="FIR_Filter"/>
   <BlockFileSet Type="BlockSrcs" Name="DDS_Gen"/>
+  <BlockFileSet Type="BlockSrcs" Name="FIR_Cleanup_filter"/>
+  <BlockFileSet Type="BlockSrcs" Name="CIC_Filter_IData"/>
+  <BlockFileSet Type="BlockSrcs" Name="CIC_Filter_QData"/>
 </GenRun>

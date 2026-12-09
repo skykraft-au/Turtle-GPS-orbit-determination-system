@@ -492,6 +492,7 @@
       "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -839,7 +840,7 @@
         "uuid": "2cfc33ea-378e-443c-a6c7-c981a19ad82e"
       }
     ],
-    "used_designators": "J1-7,R1-59,CR1,U1-15,X1,D1-3,#PWR1-146,C1-108,IC1,L1-10,Q1,SW1,TP1-29",
+    "used_designators": "#PWR1-146,C1-110,CR1,D1-3,IC1,J1-7,L1-10,Q1,R1-59,SW1,TP1-29,U1-15,X1",
     "variants": []
   },
   "sheets": [
