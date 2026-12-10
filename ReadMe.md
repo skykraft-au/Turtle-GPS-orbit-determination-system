@@ -57,10 +57,13 @@ The Turtle GPS v2.0 does not work by default, as there are issues regarding the 
 
 # Todo
 - Program LoRa receiving capabilities into the FPGA to allow for remote shutdown with a unique user-defined code.
-- Optimise size, weight, and performance of the device
+- Optimise the size of the device by compressing the PCB arrangement.
+- Optimise cost, weight and complexity by removing some decoupling capacitors and indicator LEDs, and reducing the size of the board.
+- Connect the shutdown pin on the MAX2771, along with the enable pins for each 32MHz TCXO, to IO pins on the FPGA. This allows the FPGA to control whether they are on or not, allowing them to be shut down when not in use to reduce average power consumption.
+- Further optimise the performance of the device by tuning the GPS L1 input network more accurately along with the LO frequency of the MAX2771 path and optimising the DSP path within the FPGA. Further optimisation may also come from taking discontinuous samples or reducing the 2 MS/s datastream to about 1.2 MS/s by decimating by a factor that is not a multiple of 2, thus getting closer to the Nyquist frequency.
 - Test in orbit
 - Set up a public website for uploading and processing of data
-- Add satellite ID code generator and logger to the website
+- Add a satellite ID code generator and logger to the website
 
 # Licensing
 
