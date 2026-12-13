@@ -1,9 +1,9 @@
 # Overview
-The Turtle GPS is an open-source, cost-effective, low-power, and low-weight solution to orbit determination. The device resolves the issues faced by standard tracking methods such as radar while democratising space by making tracking cooperative and community-based. The device satisfies CoCom regulations by being post-processed and non-continuous; instead, it beacons GPS data over LoRa packets at specified intervals.
+The Turtle GPS is an open-source, cost-effective, low-power, and low-weight solution to orbit determination; when mounted to a user’s satellite, the device allows for continuous positioning when used with an orbital trajectory model. The Turtle GPS does this by providing periodic beacons of GPS IQ data which can be processed on the ground for the satellite's position at the time of that sample; an orbital trajectory model interpolates between these positions to provide continuous, predictive tracking. The device resolves the issues faced by standard tracking methods such as radar while democratising space by making tracking cooperative and community-based. CoCom regulations are satisfied since the data is post-processed and non-continuous; instead, it beacons GPS data over LoRa packets at specified intervals.
 
 The device is highly configurable through the FPGA Verilog code; see the configuration section below for more information.
 
-Further development on the device is needed; the community is welcome to contribute to this. Information on directions for this development can be found in the Todo section below.
+Further development on the device is needed to add useful features and optimise factors including precision, cost, size and power consumption; the community is welcome to contribute to this. Information on directions for this development can be found in the Todo section below.
 
 [!WARNING] Turtle GPS v2.0 contains known hardware issues in the flash programming and power supply circuitry which prevent correct operation in the default configuration. These issues are corrected in Turtle GPS v2.1. See GPS v2.0/KNOWN_ISSUES.md for more information. 
 
