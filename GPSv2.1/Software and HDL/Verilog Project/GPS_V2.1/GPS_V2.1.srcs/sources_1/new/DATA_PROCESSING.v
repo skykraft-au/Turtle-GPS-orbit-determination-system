@@ -40,7 +40,6 @@
 //////////////////////////////////////////////////////////////////////////////////
 
 module DATA_PROCESSING(
-
     input wire ADC_Tick,
 
     input wire I0,
@@ -246,7 +245,6 @@ module DATA_PROCESSING(
 
     always @(negedge ADC_Tick)
     begin
-
         //----------------------------------------------------------------------
         // Decode the two-bit ADC I sample
         //----------------------------------------------------------------------
@@ -332,7 +330,6 @@ module DATA_PROCESSING(
             };
 
         end
-
     end
 
 

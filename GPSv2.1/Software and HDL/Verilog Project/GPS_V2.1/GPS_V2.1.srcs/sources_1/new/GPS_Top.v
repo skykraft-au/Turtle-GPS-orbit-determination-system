@@ -55,8 +55,7 @@ module GPS_Top(
     parameter   [7:0]   period_Sample       = GPS_Config[11:4];
     parameter   [3:0]   data_Sample         = GPS_Config[3:0];
     parameter   [31:0]  sample_time         = (data_Sample == 0)?     
-                                                (data_Transmission*2*6250) :
-                                                ((data_Transmission*2*6250)+(period_Sample*((data_Transmission*2/data_Sample)-1)*100000));
+        (data_Transmission*2*6250) : ((data_Transmission*2*6250)+(period_Sample*((data_Transmission*2/data_Sample)-1)*100000));
 
     //--------------------------------------------------------------------------------------------------
     //  Wires
@@ -66,16 +65,21 @@ module GPS_Top(
     wire LORA_CONFIG_BEGIN;
     wire reset;
     wire SAMPLE_BEGIN; 
+    wire data_processing_enable;
+    wire max_enable;
     
     wire SPI_Tick;
     wire [1:0] Data;
     
     wire ADC_Tick;
+    wire ADC_Tick_gated;
     
     wire tx_start;
     wire tx_done;
     wire tx_initialised;
     wire [7:0] packet_byte;
+
+    wire transmit_stack_complete;
 
     //--------------------------------------------------------------------------------------------------
     //  Instantiations
@@ -92,7 +96,10 @@ module GPS_Top(
         .MAX_CONFIG_BEGIN(MAX_CONFIG_BEGIN),
         .LORA_CONFIG_BEGIN(LORA_CONFIG_BEGIN),
         .SAMPLE_BEGIN(SAMPLE_BEGIN),
-        .reset(reset)
+        .data_processing_enable(data_processing_enable),
+        .reset(reset),
+        .transmit_stack_complete(transmit_stack_complete),
+        .max_enable(max_enable)
     );
     
     SPI_Clock SPI_CLOCK (
@@ -107,7 +114,8 @@ module GPS_Top(
         .MAX_SDATA(MAX_SDATA),
         .MAX_SCLK(MAX_SCLK),
         .MAX_CSN(MAX_CSN),
-        .reset(reset)
+        .reset(reset),
+        .max_enable(max_enable)
     );
 
     LORA_Driver LORA_DRIVER (
@@ -142,11 +150,30 @@ module GPS_Top(
         .tx_initialised(tx_initialised),
         .tx_start(tx_start),
         .SAMPLE_BEGIN(SAMPLE_BEGIN),
-        .reset(reset)
+        .reset(reset),
+        .transmit_stack_complete(transmit_stack_complete)
     );
+
+    //--------------------------------------------------------------------------------------------------
+    // Glitch-free ADC_Tick clock gating
+    //--------------------------------------------------------------------------------------------------
+
+    BUFGCE #(
+        .CE_TYPE("SYNC"),      // Glitch-free synchronous clock enable
+        .IS_CE_INVERTED(1'b0),
+        .IS_I_INVERTED(1'b0)
+    ) ADC_TICK_BUFGCE (
+        .I(ADC_Tick),
+        .CE(data_processing_enable),
+        .O(ADC_Tick_gated)
+    );
+
+    //--------------------------------------------------------------------------------------------------
+    // Data Processor Instantiation
+    //--------------------------------------------------------------------------------------------------
     
     DATA_PROCESSING DATA_PROCESSOR (
-        .ADC_Tick(ADC_Tick),
+        .ADC_Tick(ADC_Tick_gated),
         .Data(Data),
         .I0(I0),
         .I1(I1),

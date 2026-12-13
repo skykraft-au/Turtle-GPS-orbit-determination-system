@@ -19,12 +19,15 @@
 // 
 // Revision:
 // Revision 1.00 - Turtle GPS v2.1
-// Revision 1.01 - Fixes (all marked "CHANGED"):
+// Revision 1.01 - Fixes:
 //                 * packet build aligned to a standard (non first-word-fall-through) FIFO
 //                 * FIFO full flag guards the sample counter; a full FIFO starts transmission
 //                 * FIFO is drained after reset / power-up and reset can no longer be overridden
 //                 * first sample block is no longer one sample longer than the others
 //                 * comments corrected
+// Revision 1.02 - Changes:
+//                 * Added flag to disable the Data_Processing Module when it is not being used
+//                 * Added a full stack transmission done signal for the control module
 // Additional Comments:
 // 
 //////////////////////////////////////////////////////////////////////////////////
@@ -46,7 +49,8 @@ module DATA_Handler #(
         input wire              tx_initialised,
         output wire [7:0]       packet_byte,
         output wire             tx_start,
-        output wire             ADC_Tick
+        output wire             ADC_Tick,
+        output wire             transmit_stack_complete
     );
     
 
@@ -55,7 +59,6 @@ module DATA_Handler #(
     //--------------------------------------------------------------------------------------------------
 
     localparam fifo_data_count_max   = data_Transmission*1000;
-    
 
     //--------------------------------------------------------------------------------------------------
     //  Registers for Data Packet
@@ -77,6 +80,7 @@ module DATA_Handler #(
 
     reg         tx_start_reg                    = 0;
     reg         TRANSMIT_BEGIN                  = 0;
+    reg         transmit_stack_complete_reg     = 0;
 
     reg [30:0]  delay_reg                       = 0;
     reg [6:0]   counter                         = 0;
@@ -148,65 +152,66 @@ module DATA_Handler #(
 
     always @(posedge clk) 
     begin
-        full_m                      <= full_flag;                               //CHANGED: full is generated in the sample_tick domain
-        full_s                      <= full_m;
+        full_m                          <= full_flag;                           //CHANGED: full is generated in the sample_tick domain
+        full_s                          <= full_m;
+        transmit_stack_complete_reg     <= 0;
 
         if (reset == 1)
         begin
-            TRANSMIT_BEGIN          <= 0;
-            rd_en_reg               <= 0;
-            wr_en_reg               <= 0;
-            tx_start_reg            <= 0;
+            TRANSMIT_BEGIN              <= 0;
+            rd_en_reg                   <= 0;
+            wr_en_reg                   <= 0;
+            tx_start_reg                <= 0;
 
-            changed                 <= 1;
-            changed_d               <= 1;
+            changed                     <= 1;
+            changed_d                   <= 1;
 
-            packet_reg              <= 0;
-            packet_data_index       <= 0;
-            fifo_packet_index       <= 0;
+            packet_reg                  <= 0;
+            packet_data_index           <= 0;
+            fifo_packet_index           <= 0;
 
-            delay_reg               <= 0;                                       //CHANGED: clear state left over from the previous run
-            sample_counter          <= 0;
-            sample_loop             <= 1;
-            fill_done               <= 0;
+            delay_reg                   <= 0;                                   //CHANGED: clear state left over from the previous run
+            sample_counter              <= 0;
+            sample_loop                 <= 1;
+            fill_done                   <= 0;
 
-            flush                   <= 1;                                       //Drain the FIFO after reset
-            flush_cnt               <= 0;
-            count_clr               <= 1;                                       //Clear fifo_data_count (done in the ADC_Tick domain)
+            flush                       <= 1;                                   //Drain the FIFO after reset
+            flush_cnt                   <= 0;
+            count_clr                   <= 1;                                   //Clear fifo_data_count (done in the ADC_Tick domain)
         end
         else                                                                    //Everything below only runs outside reset, so reset can no longer be overridden
         begin
 
         if (fifo_data_count == 0)                                               //Count cleared, release the request
         begin
-            count_clr               <= 0;
+            count_clr                   <= 0;
         end
 
         if (flush == 1)                                                         //Read out stale words until the FIFO has stayed empty for 32 clocks
         begin
-            rd_en_reg               <= 1;
+            rd_en_reg                   <= 1;
 
             if (empty_flag == 1)
             begin
                 if (flush_cnt == 5'd31)
                 begin
-                    flush           <= 0;
-                    rd_en_reg       <= 0;
+                    flush               <= 0;
+                    rd_en_reg           <= 0;
                 end
                 else
                 begin
-                    flush_cnt       <= flush_cnt + 1;
+                    flush_cnt           <= flush_cnt + 1;
                 end
             end
             else
             begin
-                flush_cnt           <= 0;
+                flush_cnt               <= 0;
             end
         end
 
         if ((full_s == 1) && (empty_flag == 0) && (flush == 0))                 //FIFO full before data_Transmission words: stop sampling and send what is stored
         begin
-            fill_done               <= 1;
+            fill_done                   <= 1;
         end
 
 
@@ -215,78 +220,79 @@ module DATA_Handler #(
         begin
             if (data_Sample == 0)
             begin
-                wr_en_reg           <= 1;
+                wr_en_reg               <= 1;
             end
             else
             begin
                 if (fifo_data_count < data_Sample*1000*sample_loop)
                 begin
-                    wr_en_reg       <= 1;
+                    wr_en_reg           <= 1;
                 end
                 else if (sample_counter <= period_Sample*100_000)
                 begin
-                    sample_counter  <= sample_counter + 1;
+                    sample_counter      <= sample_counter + 1;
 
-                    wr_en_reg       <= 0;
+                    wr_en_reg           <= 0;
                 end
                 else
                 begin
-                    sample_counter  <= 0;
-                    sample_loop     <= sample_loop + 1;
+                    sample_counter      <= 0;
+                    sample_loop         <= sample_loop + 1;
                 end
             end
         end
         else
         begin
-            wr_en_reg               <= 0;
-            
+            wr_en_reg                   <= 0;
+
             if (((fifo_data_count == fifo_data_count_max) || (fill_done == 1)) && (flush == 0) && (count_clr == 0))
             begin
-                TRANSMIT_BEGIN      <= 1;
+                TRANSMIT_BEGIN          <= 1;
             end
         end
 
         if ((tx_done == 0) && (changed == 0))                                   //Triggers on low of tx_done
         begin
-            changed                 <= 1;
-            tx_start_reg            <= 0;
+            changed                     <= 1;
+            tx_start_reg                <= 0;
         end 
         else if (tx_done == 1)
         begin
-            changed                 <= 0;
+            changed                     <= 0;
         end
 
         if ((changed_d == 0) && (tx_done == 1))                                 //Triggers on high of tx_done
         begin
-            changed_d               <= 1;
+            changed_d                   <= 1;
 
-            delay_reg               <= 1;
+            delay_reg                   <= 1;
 
             if (empty_flag == 0)                                                //Increments the packet index
             begin
-                fifo_packet_index   <= fifo_packet_index + 1;
+                fifo_packet_index       <= fifo_packet_index + 1;
             end
 
-            if (empty_flag == 1) 
+            if ((empty_flag == 1) && (TRANSMIT_BEGIN == 1)) 
             begin
-                TRANSMIT_BEGIN      <= 0;
+                TRANSMIT_BEGIN              <= 0;
+                transmit_stack_complete_reg <= 1;
             end
         end
         else if (tx_done == 0)
         begin
-            changed_d               <= 0;
+            changed_d                   <= 0;
         end
 
-        if ((delay_reg != 0) && (delay_reg < 21_999_999))
+        if ((delay_reg != 0) && (delay_reg < 99_999))
         begin
-            delay_reg <= delay_reg + 1;
+            delay_reg                   <= delay_reg + 1;
         end
-        else if (delay_reg == 21_999_999)
+        else if (delay_reg == 99_999)
         begin
             delay_reg <= 0;
             if (empty_flag != 1) 
             begin
-                packet_data_index   <= 0;
+                packet_data_index       <= 0;
             end
         end
 
@@ -298,38 +304,38 @@ module DATA_Handler #(
             //  index 446: rd_en goes low, so exactly 224 reads happen (the 224th word is shifted in at index 448)
             if (packet_data_index == 0)
             begin
-                rd_en_reg           <= 1;
-                packet_data_index   <= packet_data_index + 1;
+                rd_en_reg               <= 1;
+                packet_data_index       <= packet_data_index + 1;
             end 
             else if (packet_data_index == 1)
             begin
-                packet_data_index   <= packet_data_index + 1;
+                packet_data_index       <= packet_data_index + 1;
             end
             else if (packet_data_index < 449) 
             begin
-                packet_reg          <= {packet_reg[509:0], dout};               //For LSB to MSB
+                packet_reg              <= {packet_reg[509:0], dout};               //For LSB to MSB
 
-                packet_data_index   <= packet_data_index + 2;
+                packet_data_index       <= packet_data_index + 2;
 
                 if (packet_data_index == 446) begin
-                    rd_en_reg       <= 0;
+                    rd_en_reg           <= 0;
                 end
             end
             else if (packet_data_index < 477) 
             begin
-                packet_reg[475:448] <= USER_DEFINED_BITS;
-                packet_data_index   <= 477;
+                packet_reg[475:448]     <= USER_DEFINED_BITS;
+                packet_data_index       <= 477;
             end 
             else if (packet_data_index < 489) 
             begin
-                packet_reg[487:476] <= fifo_packet_index;
-                packet_data_index   <= 489;
+                packet_reg[487:476]     <= fifo_packet_index;
+                packet_data_index       <= 489;
             end 
             else if (packet_data_index < 513)
             begin
-                packet_reg[511:488] <= satellite_id;
-                packet_data_index   <= 513;
-                tx_start_reg        <= 1;
+                packet_reg[511:488]     <= satellite_id;
+                packet_data_index       <= 513;
+                tx_start_reg            <= 1;
             end
         end
 
@@ -345,22 +351,22 @@ module DATA_Handler #(
     begin
         if (count_clr == 1)                                                     //CHANGED: was (fifo_data_count > 0) && (reset == 1); the request is held until the count reads 0
         begin
-            fifo_data_count     <= 0;
+            fifo_data_count             <= 0;
         end
 
         if (counter == 7)                                                       // Changed to 7 for 2 MHz IQ data
         begin
             if ((wr_en_reg == 1) && (full_flag == 0) && (count_clr == 0))       //No count increment (or write pulse) when the FIFO is full or being cleared
             begin
-                fifo_data_count     <= fifo_data_count + 1;
-                sample_tick_reg     <= 1;
-                counter             <= 0;
+                fifo_data_count         <= fifo_data_count + 1;
+                sample_tick_reg         <= 1;
+                counter                 <= 0;
             end
         end
         else
         begin
-            sample_tick_reg         <= 0;
-            counter                 <= counter + 1;
+            sample_tick_reg             <= 0;
+            counter                     <= counter + 1;
         end
     end
 
@@ -399,13 +405,15 @@ module DATA_Handler #(
     //  Assignments for FIFO and Transmission
     //--------------------------------------------------------------------------------------------------
 
-    assign wr_en                = wr_en_reg;
-    assign rd_en                = rd_en_reg;
+    assign wr_en                    = wr_en_reg;
+    assign rd_en                    = rd_en_reg;
 
-    assign sample_tick          = sample_tick_reg;
+    assign sample_tick              = sample_tick_reg;
     
-    assign packet_byte          = packet_reg_transfer_byte;
-    assign tx_start             = tx_start_reg;
+    assign packet_byte              = packet_reg_transfer_byte;
+    assign tx_start                 = tx_start_reg;
+
+    assign transmit_stack_complete  = transmit_stack_complete_reg;
     
 
 endmodule

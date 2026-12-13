@@ -29,7 +29,7 @@
 
 module LORA_Config #(
         // Number of SPI_Tick periods between register writes (and before the first one).
-        // 50 ticks x 2 us (SPI_Tick at 500 kHz) = 100 us. Max 65535.
+        // 50 ticks x 1 us (SPI_Tick at 1 MHz) = 50 us. Max 65535.
         parameter GAP_TICKS             = 50,
         // Number of times each register is written (1 = normal, 3 = redundancy test)
         parameter WRITE_REPEATS         = 1,
@@ -38,7 +38,7 @@ module LORA_Config #(
         // 1 = DIO4 outputs PllLock, 0 = chip default (CadDetected)
         parameter DIO4_PLL_LOCK         = 1,
         // 1 = +20 dBm on PA_BOOST (PaDac 0x87), 0 = reduced power (PaDac 0x84)
-        parameter PA_HIGH_POWER         = 0,
+        parameter PA_HIGH_POWER         = 1,
         // OutputPower field (0-15) used when PA_HIGH_POWER = 0. On PA_BOOST, Pout = 2 + value dBm
         // (0 = +2 dBm, 8 = +10 dBm, 15 = +17 dBm)
         parameter PA_LOW_OUTPUT_POWER   = 15,
@@ -48,7 +48,7 @@ module LORA_Config #(
         // Keep PA_LOW_OUTPUT_POWER small (0 = about 0 dBm on RFO).
         parameter PA_USE_RFO            = 0,
         // RegOcp value: 0x36 = on, 190 mA (original); 0x3B = on, 240 mA (maximum)
-        parameter OCP_REG               = 8'h0B,
+        parameter OCP_REG               = 8'h3B,
         // Carrier frequency word = f_MHz x 16384 (61.035 Hz steps).
         // 0x6C4000 = 433 MHz, 0x668000 = 410 MHz, 0x644000 = 401 MHz
         parameter FRF_WORD              = 24'h6C4000,
@@ -140,7 +140,7 @@ module LORA_Config #(
 
         // --- Modem ---
         address_memory[13]  = 7'h1D;    data_memory[13] = 8'h96;    // RegModemConfig1: BW 500 kHz, CR 4/7, explicit header
-        address_memory[14]  = 7'h1E;    data_memory[14] = 8'h84;    // RegModemConfig2: SF8, CRC on
+        address_memory[14]  = 7'h1E;    data_memory[14] = 8'hC4;    // RegModemConfig2: SF12, CRC on
         address_memory[15]  = 7'h20;    data_memory[15] = 8'h00;    // RegPreambleMsb
         address_memory[16]  = 7'h21;    data_memory[16] = 8'h20;    // RegPreambleLsb: 32 symbols
         address_memory[17]  = 7'h22;    data_memory[17] = 8'h40;    // RegPayloadLength: 64 bytes

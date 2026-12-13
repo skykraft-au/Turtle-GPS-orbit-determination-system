@@ -123,9 +123,9 @@ OPTRACE "add files" START { }
   add_files -quiet C:/Users/DinoColling/GPS_V2.1/GPS_V2.1.runs/synth_1/GPS_Top.dcp
   read_ip -quiet C:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/fifo_gps_data/fifo_gps_data.xci
   read_ip -quiet C:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/DDS_Gen/DDS_Gen.xci
-  read_ip -quiet c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/FIR_Cleanup_filter/FIR_Cleanup_filter.xci
-  read_ip -quiet c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/CIC_Filter_IData/CIC_Filter_IData.xci
-  read_ip -quiet c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/CIC_Filter_QData/CIC_Filter_QData.xci
+  read_ip -quiet C:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/FIR_Cleanup_filter/FIR_Cleanup_filter.xci
+  read_ip -quiet C:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/CIC_Filter_IData/CIC_Filter_IData.xci
+  read_ip -quiet C:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/CIC_Filter_QData/CIC_Filter_QData.xci
 OPTRACE "read constraints: implementation" START { }
   read_xdc C:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/constrs_1/new/design.xdc
 OPTRACE "read constraints: implementation" END { }

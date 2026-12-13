@@ -39,13 +39,13 @@ module SPI_Clock(
     //--------------------------------------------------------------------------------------------------
 
     always @(posedge clk) 
-    begin   //3 Part if statement gives a SPI Speed of 0.5 MHz at 50% duty cycle
-        if ((counter < 199) && (counter >= 99)) 
+    begin   //3 Part if statement gives a SPI Speed of 1 MHz at 50% duty cycle
+        if ((counter < 99) && (counter >= 49)) 
         begin
             SPI_Tick_reg    <= 1;
             counter         <= counter + 1;
         end 
-        else if (counter == 199) 
+        else if (counter == 99) 
         begin
             SPI_Tick_reg    <= 1;
             counter         <= 0;

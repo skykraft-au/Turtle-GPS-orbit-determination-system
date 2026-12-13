@@ -11917,9 +11917,9 @@
 		)
 		(uuid "3785c6fd-a8db-430a-8352-d869fb4e77bf")
 	)
-	(text "Digitiser"
+	(text "Digitiser - MAX2771\n"
 		(exclude_from_sim no)
-		(at 657.352 73.66 0)
+		(at 669.036 74.422 0)
 		(effects
 			(font
 				(size 5.08 5.08)
@@ -11967,7 +11967,7 @@
 		)
 		(uuid "586d8b91-696b-4dfd-9ede-0e1e6e83af4f")
 	)
-	(text "FPGA"
+	(text "FPGA - Xilinx Spartan 7 XC7S15-1FTGB196C"
 		(exclude_from_sim no)
 		(at 380.492 75.184 0)
 		(effects
@@ -12137,7 +12137,7 @@
 		)
 		(uuid "daa40c45-51c9-4cc6-9f23-ba3a1fe5d1aa")
 	)
-	(text "Power"
+	(text "Power Supply and Regulation"
 		(exclude_from_sim no)
 		(at 122.936 121.158 0)
 		(effects
@@ -12187,9 +12187,9 @@
 		)
 		(uuid "e905acb0-86ab-44e8-af75-f1d3e6df2252")
 	)
-	(text "LORA"
+	(text "LORA - SX1276\n"
 		(exclude_from_sim no)
-		(at 650.24 198.628 0)
+		(at 671.83 197.866 0)
 		(effects
 			(font
 				(size 5.08 5.08)
@@ -33865,7 +33865,7 @@
 		(dnp no)
 		(uuid "57895592-2c74-4b86-999c-fc07856680b0")
 		(property "Reference" "C19"
-			(at 128.778 374.904 0)
+			(at 127.508 374.904 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33876,7 +33876,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 128.016 379.73 0)
+			(at 127.762 379.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34038,8 +34038,7 @@
 		(dnp no)
 		(uuid "5a4ebab2-37fb-4551-a38e-7e31f9871131")
 		(property "Reference" "C41"
-			(at 282.448 283.464 0)
-			(hide yes)
+			(at 280.162 284.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34051,7 +34050,6 @@
 		)
 		(property "Value" "100nF"
 			(at 280.67 288.29 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37062,7 +37060,7 @@
 		(dnp no)
 		(uuid "77d5a9ba-c350-453d-9db2-664d3d869802")
 		(property "Reference" "C12"
-			(at 82.55 369.57 0)
+			(at 81.788 370.078 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37073,7 +37071,7 @@
 			)
 		)
 		(property "Value" "0.47uF"
-			(at 82.042 374.65 0)
+			(at 81.788 374.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41776,8 +41774,7 @@
 		(dnp no)
 		(uuid "9e3de97f-ee20-4991-b011-1f463913ea4a")
 		(property "Reference" "C45"
-			(at 306.578 326.644 0)
-			(hide yes)
+			(at 304.546 327.914 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41788,8 +41785,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 304.8 331.47 0)
-			(hide yes)
+			(at 304.292 331.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42169,7 +42165,7 @@
 		(dnp no)
 		(uuid "a2a3d116-4cd4-4561-8138-58663d16bf32")
 		(property "Reference" "C4"
-			(at 62.992 374.65 0)
+			(at 62.738 370.078 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42179,7 +42175,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 63.5 370.078 0)
+			(at 63.754 374.396 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -44950,8 +44946,7 @@
 		(dnp no)
 		(uuid "baafc7f5-517f-46de-8254-e2933e09bd19")
 		(property "Reference" "C44"
-			(at 293.878 316.484 0)
-			(hide yes)
+			(at 291.592 317.754 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -44963,7 +44958,6 @@
 		)
 		(property "Value" "100nF"
 			(at 292.1 321.31 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -47940,7 +47934,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 68.326 374.396 0)
+			(at 67.818 374.396 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50863,7 +50857,7 @@
 		(dnp no)
 		(uuid "eb77b15a-a188-4db3-99ef-397a79cab867")
 		(property "Reference" "C29"
-			(at 152.908 372.618 0)
+			(at 154.94 373.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -50874,7 +50868,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 153.416 376.936 0)
+			(at 155.194 375.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52209,8 +52203,7 @@
 		(dnp no)
 		(uuid "f62d544a-92bc-4192-a463-d6b638372c87")
 		(property "Reference" "C39"
-			(at 264.668 354.584 0)
-			(hide yes)
+			(at 262.382 355.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52221,8 +52214,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 262.89 359.41 0)
-			(hide yes)
+			(at 261.874 359.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

@@ -15,6 +15,7 @@
 // 
 // Revision:
 // Revision 1.00 - Turtle GPS v2.1
+// Revision 1.01 - Added additional state machine logic to disable the MAX2771 when not in use for power consumption minimisation
 // Additional Comments:
 // 
 //////////////////////////////////////////////////////////////////////////////////
@@ -23,6 +24,7 @@
 module MAX_Driver(
         input wire      clk,
         input wire      MAX_CONFIG_BEGIN,
+        input wire      max_enable,
         input wire      reset,
         input wire      SPI_Tick,
         output wire     MAX_SDATA,
@@ -39,7 +41,51 @@ module MAX_Driver(
                     start   = 2'b01,    //Start will initialise, address and select write
                     data    = 2'b10,    //This will transmit the data for the 32 bit register
                     stop    = 2'b11;    //Ends the transfer
-    
+
+    //--------------------------------------------------------------------------------------------------
+    // MAX2771 enable/disable states
+    //--------------------------------------------------------------------------------------------------
+
+    localparam [2:0]
+        idle_wait_for_low  = 3'd0,
+        idle_wait_for_high = 3'd1,
+        start_enable       = 3'd2,
+        data_enable        = 3'd3,
+        stop_enable        = 3'd4;
+
+    //--------------------------------------------------------------------------------------------------
+    // MAX2771 Configuration Register 1 enable/disable values
+    //--------------------------------------------------------------------------------------------------
+
+    // Configuration Register 1 is address 0x0.
+    localparam [3:0] MAX_CONFIG_REG_1_ADDRESS = 4'h0;
+
+    // Replace these with the correct complete 32-bit register values.
+    // Only the required enable/disable control bit should differ.
+    localparam [31:0] MAX_CONFIG_REG_1_ENABLED  = 32'hBEA41503;
+    localparam [31:0] MAX_CONFIG_REG_1_DISABLED = 32'hFEA41503;
+
+    //--------------------------------------------------------------------------------------------------
+    // MAX2771 enable/disable state-machine registers
+    //--------------------------------------------------------------------------------------------------
+
+    reg [2:0] enable_state              = idle_wait_for_low;
+    reg [2:0] enable_state_next         = idle_wait_for_low;
+
+    reg [5:0] enable_bit                = 0;
+    reg [5:0] enable_bit_next           = 0;
+
+    reg [31:0] enable_data_bits         = 0;
+    reg [31:0] enable_data_bits_next    = 0;
+
+    reg enable_CSN_reg                  = 1;
+    reg enable_CSN_reg_next             = 1;
+
+    reg enable_SDATA_reg                = 1'bz;
+    reg enable_SDATA_reg_next           = 1'bz;
+
+    reg enable_SCLK_en                  = 1;
+    reg enable_SCLK_en_next             = 1;
 
     //--------------------------------------------------------------------------------------------------
     //  Registers
@@ -128,6 +174,15 @@ module MAX_Driver(
                 
             bit                     <= 0;
             max_register_index      <= 0;
+
+            enable_state            <= idle_wait_for_low;
+
+            enable_CSN_reg          <= 1;
+            enable_SDATA_reg        <= 1'bz;
+            enable_SCLK_en          <= 1;
+
+            enable_bit              <= 0;
+            enable_data_bits        <= 0;
         end
         else
         begin
@@ -141,6 +196,15 @@ module MAX_Driver(
                 
             bit                     <= bit_next;
             max_register_index      <= max_register_index_next;
+
+            enable_state <= enable_state_next;
+
+            enable_CSN_reg <= enable_CSN_reg_next;
+            enable_SDATA_reg <= enable_SDATA_reg_next;
+            enable_SCLK_en <= enable_SCLK_en_next;
+
+            enable_bit <= enable_bit_next;
+            enable_data_bits <= enable_data_bits_next;
         end
     end
     
@@ -238,15 +302,191 @@ module MAX_Driver(
             end
         endcase
     end
+
+    //--------------------------------------------------------------------------------------------------
+    // MAX2771 enable/disable state machine
+    //--------------------------------------------------------------------------------------------------
+
+    always @(negedge SPI_Tick)
+    begin
+        // Default: retain the current state and outputs.
+        enable_state_next <= enable_state;
+
+        enable_CSN_reg_next <= enable_CSN_reg;
+        enable_SDATA_reg_next <= enable_SDATA_reg;
+        enable_SCLK_en_next <= enable_SCLK_en;
+
+        enable_bit_next <= enable_bit;
+        enable_data_bits_next <= enable_data_bits;
+
+        case (enable_state)
+
+            // max_enable starts high, so initially wait for a request
+            // to disable the MAX2771.
+            idle_wait_for_low:
+            begin
+                enable_CSN_reg_next <= 1;
+                enable_SCLK_en_next <= 1;
+                enable_SDATA_reg_next <= 1'bz;
+                enable_bit_next <= 0;
+
+                if (max_enable == 0)
+                begin
+                    enable_state_next <= start_enable;
+                end
+            end
+
+            // Send the eight leading zeros, four address bits and write bit.
+            start_enable:
+            begin
+                enable_CSN_reg_next <= 0;
+                enable_SCLK_en_next <= 0;
+
+                if (enable_bit < 8)
+                begin
+                    enable_SDATA_reg_next <= 0;
+                    enable_bit_next <= enable_bit + 1;
+                end
+                else if (enable_bit < 12)
+                begin
+                    enable_SDATA_reg_next <=
+                        MAX_CONFIG_REG_1_ADDRESS[11-enable_bit];
+
+                    enable_bit_next <= enable_bit + 1;
+                end
+                else
+                begin
+                    // Write-process bit.
+                    enable_SDATA_reg_next <= 0;
+                    enable_bit_next <= 0;
+                    enable_state_next <= data_enable;
+                end
+            end
+
+            // Send three turnaround bits followed by the 32-bit register value.
+            data_enable:
+            begin
+                /*
+                * Capture the complete register value at the start of the
+                * data phase. It then remains fixed for the entire transfer,
+                * even if max_enable changes during the SPI transaction.
+                */
+                if (enable_bit == 0)
+                begin
+                    if (max_enable == 1)
+                    begin
+                        enable_data_bits_next <= MAX_CONFIG_REG_1_ENABLED;
+                    end
+                    else
+                    begin
+                        enable_data_bits_next <= MAX_CONFIG_REG_1_DISABLED;
+                    end
+                end
+
+                if (enable_bit < 3)
+                begin
+                    // Three zero turnaround bits.
+                    enable_SDATA_reg_next <= 0;
+                    enable_bit_next <= enable_bit + 1;
+                end
+                else if (enable_bit < 34)
+                begin
+                    // Bits 31 down to 1.
+                    enable_SDATA_reg_next <=
+                        enable_data_bits[34-enable_bit];
+
+                    enable_bit_next <= enable_bit + 1;
+                end
+                else
+                begin
+                    // Bit 0.
+                    enable_SDATA_reg_next <= enable_data_bits[0];
+                    enable_bit_next <= 0;
+                    enable_state_next <= stop_enable;
+                end
+            end
+
+            // End the SPI transaction and choose the next waiting state.
+            stop_enable:
+            begin
+                enable_CSN_reg_next <= 1;
+                enable_SCLK_en_next <= 1;
+                enable_SDATA_reg_next <= 1'bz;
+
+                if (enable_bit < 4)
+                begin
+                    enable_bit_next <= enable_bit + 1;
+                end
+                else
+                begin
+                    enable_bit_next <= 0;
+
+                    if (max_enable == 1)
+                    begin
+                        // The MAX2771 has just been enabled.
+                        // Wait for the next disable request.
+                        enable_state_next <= idle_wait_for_low;
+                    end
+                    else
+                    begin
+                        // The MAX2771 has just been disabled.
+                        // Wait for the next enable request.
+                        enable_state_next <= idle_wait_for_high;
+                    end
+                end
+            end
+
+            // Wait for the next request to enable the MAX2771.
+            idle_wait_for_high:
+            begin
+                enable_CSN_reg_next <= 1;
+                enable_SCLK_en_next <= 1;
+                enable_SDATA_reg_next <= 1'bz;
+                enable_bit_next <= 0;
+
+                if (max_enable == 1)
+                begin
+                    enable_state_next <= start_enable;
+                end
+            end
+
+            default:
+            begin
+                enable_state_next <= idle_wait_for_low;
+
+                enable_CSN_reg_next <= 1;
+                enable_SCLK_en_next <= 1;
+                enable_SDATA_reg_next <= 1'bz;
+
+                enable_bit_next <= 0;
+                enable_data_bits_next <= 0;
+            end
+
+        endcase
+    end
     
 
     //--------------------------------------------------------------------------------------------------
-    //  Assignment
+    // SPI output selection
     //--------------------------------------------------------------------------------------------------
-    
-    assign MAX_CSN      = CSN_reg;
-    assign MAX_SCLK     = (!SCLK_en)? SPI_Tick:1'b0;
-    assign MAX_SDATA    = SDATA_reg;
+
+    wire enable_transfer_active;
+
+    assign enable_transfer_active =
+        (enable_state == start_enable) ||
+        (enable_state == data_enable)  ||
+        (enable_state == stop_enable);
+
+    assign MAX_CSN =
+        (enable_transfer_active == 1) ? enable_CSN_reg : CSN_reg;
+
+    assign MAX_SDATA =
+        (enable_transfer_active == 1) ? enable_SDATA_reg : SDATA_reg;
+
+    assign MAX_SCLK =
+        (enable_transfer_active == 1) ?
+            ((!enable_SCLK_en) ? SPI_Tick : 1'b0) :
+            ((!SCLK_en) ? SPI_Tick : 1'b0);
     
     
 endmodule

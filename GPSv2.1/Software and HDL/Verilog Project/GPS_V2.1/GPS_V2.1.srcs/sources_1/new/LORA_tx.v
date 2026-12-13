@@ -31,7 +31,7 @@
 //                  MISO is the SX1276 MISO pin.
 //
 // Revision:
-// Revision 0.02 - Rewritten with read-back and verification
+// Revision 1.02 - Rewritten with read-back and verification
 //////////////////////////////////////////////////////////////////////////////////
 
 module LORA_tx #(
@@ -40,7 +40,7 @@ module LORA_tx #(
         parameter           tx_mode_delay       = 14'd50,
 
         parameter           frame_gap           = 4,        // SPI_Tick periods CSN stays high between frames
-        parameter           stby_settle         = 400,      // ticks to wait after writing standby (400 x 2 us = 0.8 ms)
+        parameter           stby_settle         = 400,      // ticks to wait after writing standby (400 x 1 us = 0.4 ms)
         parameter           pre_tx_delay        = 0,        // ticks between the FIFO write and the pre-TX standby check
         parameter           MAX_STBY_TRIES      = 5,        // standby writes before giving up on a packet
         parameter           MAX_VERIFY_TRIES    = 5,        // write/read-back attempts per register
@@ -48,7 +48,11 @@ module LORA_tx #(
         parameter           MAX_TX_RETRY        = 3,        // TX restarts after a failed start or a TxDone timeout
         parameter           TXDONE_FROM_DIO0    = 1,        // 1 = wait on the DIO0 pin, 0 = poll RegIrqFlags over SPI
         parameter           irq_poll_gap        = 250,      // ticks between RegIrqFlags reads when polling (1 ms)
-        parameter           TX_TIMEOUT_TICKS    = 150000    // 300 ms (airtime is about 277 ms)
+        //parameter           TX_TIMEOUT_TICKS    = 100000    // 100 ms (airtime is about 70 ms) - SF8
+        //parameter           TX_TIMEOUT_TICKS    = 200000    // 200 ms (airtime is about 153 ms) - SF9
+        //parameter           TX_TIMEOUT_TICKS    = 400000    // 400 ms (airtime is about 277 ms) - SF10
+        //parameter           TX_TIMEOUT_TICKS    = 700000    // 700 ms (airtime is about 525 ms) - SF11
+        parameter           TX_TIMEOUT_TICKS    = 1200000    // 1200 ms (airtime is about 933 ms) - SF12
     )(
         input wire          clk,
         input wire          SPI_Tick,

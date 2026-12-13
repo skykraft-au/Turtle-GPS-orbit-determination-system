@@ -95,14 +95,14 @@ set_property used_in_implementation false [get_files -all c:/Users/DinoColling/G
 read_ip -quiet C:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/DDS_Gen/DDS_Gen.xci
 set_property used_in_implementation false [get_files -all c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.gen/sources_1/ip/DDS_Gen/DDS_Gen_ooc.xdc]
 
-read_ip -quiet c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/FIR_Cleanup_filter/FIR_Cleanup_filter.xci
+read_ip -quiet C:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/FIR_Cleanup_filter/FIR_Cleanup_filter.xci
 set_property used_in_implementation false [get_files -all c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.gen/sources_1/ip/FIR_Cleanup_filter/constraints/fir_compiler_v7_2.xdc]
 set_property used_in_implementation false [get_files -all c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.gen/sources_1/ip/FIR_Cleanup_filter/FIR_Cleanup_filter_ooc.xdc]
 
-read_ip -quiet c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/CIC_Filter_IData/CIC_Filter_IData.xci
+read_ip -quiet C:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/CIC_Filter_IData/CIC_Filter_IData.xci
 set_property used_in_implementation false [get_files -all c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.gen/sources_1/ip/CIC_Filter_IData/CIC_Filter_IData_ooc.xdc]
 
-read_ip -quiet c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/CIC_Filter_QData/CIC_Filter_QData.xci
+read_ip -quiet C:/Users/DinoColling/GPS_V2.1/GPS_V2.1.srcs/sources_1/ip/CIC_Filter_QData/CIC_Filter_QData.xci
 set_property used_in_implementation false [get_files -all c:/Users/DinoColling/GPS_V2.1/GPS_V2.1.gen/sources_1/ip/CIC_Filter_QData/CIC_Filter_QData_ooc.xdc]
 
 OPTRACE "Adding files" END { }
